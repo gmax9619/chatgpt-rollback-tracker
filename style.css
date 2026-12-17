@@ -130,3 +130,28 @@ h2 { font-size: 22px; margin: 0; letter-spacing: -.03em; }
   .dashboard-section { margin-top: 30px; }
   .section-heading .muted { white-space: normal; text-align: right; }
 }
+
+/* Community wishes */
+.wish-panel { position: relative; display: grid; grid-template-columns: minmax(0,1fr) minmax(240px, .75fr); align-items: center; gap: 22px 40px; border: 1px solid #615040; border-radius: 15px; padding: 27px; margin-top: 14px; background: radial-gradient(ellipse at 100% 0, #322820, transparent 72%), var(--panel); }
+.wish-copy h2 { font-size: clamp(22px, 3vw, 29px); line-height: 1.2; }
+.wish-copy p { color: #d2d5d5; font-size: 15px; margin: 10px 0 0; }
+.wish-copy .wish-fine { color: var(--muted); font-size: 12px; }
+.wish-actions { min-width: 0; display: grid; gap: 8px; align-items: center; }
+.wish-counter { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.wish-counter strong { display: block; color: var(--amber); font-size: clamp(34px, 5vw, 50px); line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -.045em; overflow-wrap: anywhere; }
+.wish-counter span { color: var(--muted); font-size: 13px; }
+.wish-button { width: 100%; border: 1px solid #f6cf8d; border-radius: 9px; padding: 12px 16px; background: #f3c77d; color: #251c13; font-weight: 740; cursor: pointer; transition: background .15s ease, transform .15s ease; }
+.wish-button:hover:not(:disabled) { background: #ffda9b; transform: translateY(-1px); }
+.wish-button:active:not(:disabled) { transform: translateY(1px); }
+.wish-button:disabled { color: #d6c5ab; background: #38322a; border-color: #5e5140; cursor: default; }
+.wish-feedback { min-height: 1.4em; color: var(--muted); font-size: 12px; margin: 0; }
+.wish-feedback[data-tone="good"] { color: var(--green); }
+.wish-feedback[data-tone="warning"] { color: var(--amber); }
+.wish-refresh { color: var(--muted); background: none; border: 0; padding: 0; font-size: 12px; justify-self: start; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.wish-refresh:disabled { opacity: .5; cursor: default; }
+.wish-privacy { grid-column: 1 / -1; font-size: 11px; color: var(--muted); margin: 0; padding-top: 12px; border-top: 1px solid #473b31; }
+.wish-privacy a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 600px) {
+  .wish-panel { grid-template-columns: 1fr; gap: 16px; padding: 21px; }
+}
+@media (prefers-reduced-motion: reduce) { .wish-button { transition: none; } }
