@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Independent tracking of ChatGPT and Codex shared usage policy changes, official announcements, and community feedback.">
+  <meta name="theme-color" content="#121416">
+  <title>ChatGPT Rollback Tracker</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="./" aria-label="ChatGPT Rollback Tracker home"><span class="mark" aria-hidden="true">↶</span><span>Rollback<span class="muted">Tracker</span></span></a>
+      <nav aria-label="Primary">
+        <a href="#timeline">Timeline</a>
+        <a href="#sources">Sources</a>
+        <a href="https://github.com/gmax9619/chatgpt-rollback-tracker">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-top">
+        <span class="eyebrow">CHATGPT / CODEX</span>
+        <button id="share" class="small-button" type="button">Copy link <span aria-hidden="true">↗</span></button>
+      </div>
+      <h1 id="headline">Has the shared usage policy been reversed?</h1>
+      <div class="status" id="status" data-state="unknown" role="status">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="status-label">Checking…</span>
+      </div>
+      <p id="status-detail" class="hero-description">Loading the latest editorial review.</p>
+      <div class="status-meta">
+        <span>Last policy review <strong id="reviewed">—</strong></span>
+        <span id="share-feedback" aria-live="polite"></span>
+      </div>
+    </section>
+
+    <section class="metrics" aria-label="Policy at a glance">
+      <article class="metric">
+        <span class="eyebrow">DAYS SINCE ANNOUNCEMENT</span>
+        <strong id="days" class="metric-value">—</strong>
+        <span id="announced" class="muted">Public announcement</span>
+      </article>
+      <article class="metric">
+        <span class="eyebrow">PLUS ROLLOUT</span>
+        <strong class="metric-value metric-text" id="rollout">—</strong>
+        <span id="rollout-note" class="muted"></span>
+      </article>
+      <article class="metric">
+        <span class="eyebrow">POLICY MONITOR</span>
+        <strong class="metric-value metric-text">Source checks</strong>
+        <a href="https://github.com/gmax9619/chatgpt-rollback-tracker/actions" class="muted">View GitHub Actions ↗</a>
+      </article>
+    </section>
+
+    <div class="columns">
+      <section id="timeline" aria-labelledby="timeline-heading">
+        <div class="section-heading"><h2 id="timeline-heading">Timeline</h2><span class="muted">Latest first</span></div>
+        <div id="events" class="timeline"></div>
+      </section>
+      <aside id="sources" aria-labelledby="sources-heading">
+        <div class="section-heading"><h2 id="sources-heading">Sources</h2></div>
+        <div id="source-list" class="source-list"></div>
+        <div class="method">
+          <h3>How this works</h3>
+          <p>We track official statements and distinguish them from community reports. A change to a help page or a quota reset is not, by itself, a policy reversal.</p>
+          <p>Scheduled checks flag changes in selected policy language for manual review. This dashboard is an editorial snapshot, not a live account quota meter or a prediction.</p>
+          <a href="https://github.com/gmax9619/chatgpt-rollback-tracker/issues">Report an update or correction ↗</a>
+        </div>
+      </aside>
+    </div>
+    <noscript><p>JavaScript is required to load the tracker data. Read the latest <a href="https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits">official usage policy</a> directly.</p></noscript>
+  </main>
+
+  <footer class="shell footer">
+    <span>Independent community project. Not affiliated with OpenAI.</span>
+    <a href="https://github.com/gmax9619/chatgpt-rollback-tracker">Open source on GitHub ↗</a>
+  </footer>
+</body>
+</html>

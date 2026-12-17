@@ -1,0 +1,65 @@
+{
+  "status": "not-reversed",
+  "reviewedOn": "2026-12-17",
+  "announcedOn": "2026-12-14",
+  "summary": "OpenAI's published policy still combines ChatGPT higher-reasoning and Codex usage. We have not found an official announcement reversing the policy as of the review date.",
+  "plusRollout": "Rolling out",
+  "plusRolloutNote": "Full completion has not been confirmed.",
+  "events": [
+    {
+      "date": "2026-12-17",
+      "kind": "official",
+      "title": "Shared policy remains published",
+      "description": "The official help article continues to describe the combined allowance for Plus, Pro and Business. A reversal has not been confirmed.",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "community",
+      "title": "Requests to restore separate allowances grow",
+      "description": "Subscribers are asking for separate limits and clearer usage accounting in OpenAI's developer forum. Individual reports do not establish overall cancellation rates.",
+      "url": "https://community.openai.com/t/please-keep-chatgpt-and-codex-usage-limits-separate-in-december-2026/1411466"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "community",
+      "title": "Rapid usage depletion reported",
+      "description": "Users report unexpectedly fast allowance consumption after the transition. These reports are not a confirmed diagnosis of a billing or metering bug.",
+      "url": "https://github.com/openai/codex/issues/68537"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "official",
+      "title": "Chat and Work integration announced",
+      "description": "OpenAI announced a unified interface and shared ChatGPT/Codex usage allowance, with a staged rollout to paying plans.",
+      "url": "https://learn.chatgpt.com/docs/whats-new/chat-and-work"
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenAI Help Center",
+      "description": "Shared usage rules and plan limits",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
+    },
+    {
+      "name": "OpenAI release notes",
+      "description": "Official product and policy announcements",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "name": "OpenAI Developer Community",
+      "description": "Community feedback and requests for separation",
+      "url": "https://community.openai.com/t/1411466"
+    },
+    {
+      "name": "Codex GitHub issues",
+      "description": "User-reported usage and metering issues",
+      "url": "https://github.com/openai/codex/issues"
+    },
+    {
+      "name": "r/ChatGPT",
+      "description": "Public discussion; not representative survey data",
+      "url": "https://www.reddit.com/r/ChatGPT/"
+    }
+  ]
+}
