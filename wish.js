@@ -5,35 +5,26 @@
 (() => {
   const endpoint = "https://abacus.jasoncameron.dev";
   const counterPath = "gmax9619.github.io-chatgpt-rollback-tracker/wishes-v1";
-  const storageKey = "rollback-tracker:wish-day:v1";
   const $ = (id) => document.getElementById(id);
   const count = $("wish-count");
   const button = $("wish-button");
   const label = $("wish-button-label");
   const feedback = $("wish-feedback");
   const refresh = $("wish-refresh");
-  let pending = false;
+  let sending = false;
+  let queued = 0;
   let readPending = false;
   let available = false;
-  let lastDay = "";
   let requestVersion = 0;
-  let retryAfter = 0;
 
-  function utcDay() { return new Date().toISOString().slice(0, 10); }
-  function storedDay() {
-    try { return localStorage.getItem(storageKey) || ""; }
-    catch { return ""; }
-  }
-  function alreadyWished() { return lastDay === utcDay() || storedDay() === utcDay(); }
   function note(message, tone = "") {
     feedback.textContent = message;
     feedback.dataset.tone = tone;
   }
   function updateButton() {
-    const wished = alreadyWished();
-    button.disabled = pending || wished || !available || Date.now() < retryAfter;
-    refresh.disabled = pending || readPending;
-    label.textContent = pending ? "Sending wish…" : wished ? "Wish sent today" : !available ? "Counter unavailable" : Date.now() < retryAfter ? "Please wait" : "Pray for rollback";
+    button.disabled = !available;
+    refresh.disabled = sending || readPending;
+    label.textContent = available ? "Pray for rollback" : readPending ? "Loading…" : "Counter unavailable";
   }
   async function counterRequest(action) {
     const response = await fetch(endpoint + "/" + action + "/" + counterPath, {
@@ -52,7 +43,7 @@
   function showCount(value) { count.textContent = value.toLocaleString("en-US"); }
 
   async function readCount() {
-    if (pending || readPending) return;
+    if (sending || readPending) return;
     readPending = true;
     const version = ++requestVersion;
     if (!available) note("Loading shared counter…");
@@ -62,7 +53,7 @@
       if (version !== requestVersion) return;
       showCount(value);
       available = true;
-      if (Date.now() >= retryAfter) note(alreadyWished() ? "Your wish has been counted today. Thank you!" : "Add your wish to the shared count.", alreadyWished() ? "good" : "");
+      note("Tap to add a wish. Every click counts.");
     } catch (error) {
       if (version !== requestVersion) return;
       available = false;
@@ -75,35 +66,41 @@
     }
   }
 
-  button.addEventListener("click", async () => {
-    if (pending || alreadyWished() || !available || Date.now() < retryAfter) return;
-    const day = utcDay();
-    pending = true;
-    requestVersion++; // Ignore an older read that finishes after this write.
-    note("Sending your wish…");
+  // Queue each deliberate click, including rapid clicks. Send sequentially so
+  // responses stay ordered. Never retry a write if its outcome is uncertain.
+  async function sendWishes() {
+    if (sending || !available) return;
+    sending = true;
+    requestVersion++;
     updateButton();
+    let confirmed = 0;
     try {
-      const value = await counterRequest("hit");
-      showCount(value);
-      lastDay = day;
-      try { localStorage.setItem(storageKey, day); } catch { /* session fallback */ }
-      note("Wish counted. Thank you for joining in!", "good");
+      while (queued > 0) {
+        queued--;
+        note(queued ? "Sending wish · " + queued + " more in queue" : "Sending wish…");
+        const value = await counterRequest("hit");
+        showCount(value);
+        confirmed++;
+      }
+      note(confirmed === 1 ? "Wish counted! 🙏" : confirmed + " wishes counted! 🙏", "good");
     } catch (error) {
-      // A timeout can happen after the increment was applied. Never retry automatically.
-      retryAfter = Date.now() + 60000;
-      note("Could not confirm your wish. It may have been counted; refresh before trying again.", "warning");
+      const unsent = queued;
+      queued = 0;
+      available = false;
+      note("Could not confirm the last wish. " + (unsent ? unsent + " queued wishes were not sent. " : "") + "Refresh before trying again.", "warning");
       console.warn("Unable to confirm wish:", error);
-      setTimeout(updateButton, 60000);
     } finally {
-      pending = false;
+      sending = false;
       updateButton();
     }
-  });
+  }
 
-  refresh.addEventListener("click", readCount);
-  window.addEventListener("storage", (event) => {
-    if (event.key === storageKey) { updateButton(); if (alreadyWished()) note("Your wish has been counted today. Thank you!", "good"); }
+  button.addEventListener("click", () => {
+    if (!available) return;
+    queued++;
+    sendWishes();
   });
+  refresh.addEventListener("click", readCount);
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden) { updateButton(); readCount(); }
   });
