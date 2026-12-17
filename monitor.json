@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-17T20:32:41Z",
+  "checkedAt": "2026-12-17T23:52:46Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -23,6 +23,30 @@
     "since": "2026-12-14",
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-14+%22shared+usage%22&type=issues",
     "issues": [
+      {
+        "number": 68985,
+        "title": "[Pro 10× vs Pro 20×] Codex usage meter depletes much faster on one account under comparable work",
+        "url": "https://github.com/openai/codex/issues/68985",
+        "createdAt": "2026-12-17T23:50:19Z",
+        "state": "open",
+        "comments": 0
+      },
+      {
+        "number": 68973,
+        "title": "[Critical][ChatGPT Plus] Usage exhaustion locks existing conversations and disables unlimited Instant mode",
+        "url": "https://github.com/openai/codex/issues/68973",
+        "createdAt": "2026-12-17T23:16:16Z",
+        "state": "open",
+        "comments": 2
+      },
+      {
+        "number": 68945,
+        "title": "Abnormal quota depletion after unexpected reset – GPT-6.2 Sol Medium / Plus",
+        "url": "https://github.com/openai/codex/issues/68945",
+        "createdAt": "2026-12-17T20:47:31Z",
+        "state": "open",
+        "comments": 2
+      },
       {
         "number": 68889,
         "title": "ChatGPT has become significantly worse after the Chat and Work unification",
@@ -61,34 +85,10 @@
         "url": "https://github.com/openai/codex/issues/68770",
         "createdAt": "2026-12-17T07:10:59Z",
         "state": "open",
-        "comments": 1
-      },
-      {
-        "number": 68752,
-        "title": "[Plus][Windows] Unexplained loss of 471.92 credits, abnormal quota depletion, GPT-6.3 Astra and CLI attribution inconsistent with 1,321 local response records",
-        "url": "https://github.com/openai/codex/issues/68752",
-        "createdAt": "2026-12-17T05:27:22Z",
-        "state": "open",
-        "comments": 1
-      },
-      {
-        "number": 68683,
-        "title": "Unexpected rapid token consumption for \"GPT-6.2 Astra mittel\"",
-        "url": "https://github.com/openai/codex/issues/68683",
-        "createdAt": "2026-12-16T23:37:44Z",
-        "state": "open",
-        "comments": 3
-      },
-      {
-        "number": 68599,
-        "title": "Critical business disruption – GPT-6.2 rollout, excessive usage consumption and shared project restrictions",
-        "url": "https://github.com/openai/codex/issues/68599",
-        "createdAt": "2026-12-16T16:56:40Z",
-        "state": "open",
-        "comments": 4
+        "comments": 2
       }
     ],
-    "total": 41,
+    "total": 44,
     "incomplete": false
   }
 }
