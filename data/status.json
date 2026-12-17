@@ -4,7 +4,7 @@
   "announcedOn": "2026-12-14",
   "summary": "OpenAI's published policy still combines ChatGPT higher-reasoning and Codex usage. We have not found an official announcement reversing the policy as of the review date.",
   "plusRollout": "Rolling out",
-  "plusRolloutNote": "Full completion has not been confirmed.",
+  "plusRolloutNote": "Official guidance still describes a rollout to Plus; full completion has not been confirmed.",
   "events": [
     {
       "date": "2026-12-17",
@@ -42,6 +42,11 @@
       "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
     },
     {
+      "name": "OpenAI usage guidance",
+      "description": "Plus rollout and what counts toward the shared allowance",
+      "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-chatgpt-and-codex"
+    },
+    {
       "name": "OpenAI release notes",
       "description": "Official product and policy announcements",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
@@ -61,5 +66,87 @@
       "description": "Public discussion; not representative survey data",
       "url": "https://www.reddit.com/r/ChatGPT/"
     }
-  ]
+  ],
+  "policyFacts": [
+    {
+      "label": "Advanced reasoning + Codex",
+      "value": "Shared allowance",
+      "detail": "Advanced models, reasoning, Voice and image generation count toward the shared allowance."
+    },
+    {
+      "label": "Instant text chat",
+      "value": "Unlimited",
+      "detail": "Does not draw from the shared allowance under the published rules, subject to abuse safeguards."
+    },
+    {
+      "label": "Plus limits",
+      "value": "5-hour + weekly",
+      "detail": "Both allowances must have remaining capacity."
+    }
+  ],
+  "community": {
+    "reviewedOn": "2026-12-17",
+    "summary": "The highlighted discussions are largely critical. Users report faster depletion, disrupted workflows and cancellation intentions; other posts ask for clarification or preservation of capacity.",
+    "note": "Editorial selection of public posts, not a representative survey. Reddit scores are snapshots, not unique supporters or cancellation counts.",
+    "posts": [
+      {
+        "platform": "r/ChatGPT",
+        "date": "2026-12-16",
+        "theme": "Cancellation reported",
+        "tone": "critical",
+        "title": "Plus subscriber says they are cancelling",
+        "description": "A subscriber objects to everyday chats drawing on usage and says they are cancelling Plus.",
+        "score": 1149,
+        "url": "https://www.reddit.com/r/ChatGPT/comments/1ymjg0p/gpt_is_dead_now/"
+      },
+      {
+        "platform": "r/ChatGPT",
+        "date": "2026-12-15",
+        "theme": "Workflow disruption",
+        "tone": "critical",
+        "title": "Shared limits interrupt school and work",
+        "description": "The poster describes running out of Work usage and losing access to higher-reasoning Chat, then reports cancelling.",
+        "score": 607,
+        "url": "https://www.reddit.com/r/ChatGPT/comments/1yley88/openai_merged_chat_and_work_usage_limits_worst/"
+      },
+      {
+        "platform": "r/ChatGPT",
+        "date": "2026-12-16",
+        "theme": "Cancellation reported",
+        "tone": "critical",
+        "title": "Subscriber objects to hitting limits after casual conversation",
+        "description": "The poster reports reaching a limit after an hour and describes cancelling.",
+        "score": 323,
+        "url": "https://www.reddit.com/r/ChatGPT/comments/1ylwplx/cancelling_the_subscription/"
+      },
+      {
+        "platform": "r/ChatGPT",
+        "date": "2026-12-16",
+        "theme": "Value concerns",
+        "tone": "critical",
+        "title": "Subscriber says Plus value has fallen",
+        "description": "A long-term subscriber criticizes the shared policy and says it changes their assessment of the paid plan.",
+        "score": 203,
+        "url": "https://www.reddit.com/r/ChatGPT/comments/1ym57yf/the_shared_chatgpt_and_codex_usage_limits_have/"
+      },
+      {
+        "platform": "Codex issues",
+        "date": "2026-12-16",
+        "theme": "Clarification",
+        "tone": "question",
+        "title": "Pro user asks how the weekly allowance changed",
+        "description": "Requests clarification about practical Codex capacity and historical usage percentages following migration.",
+        "url": "https://github.com/openai/codex/issues/68526"
+      },
+      {
+        "platform": "OpenAI Developer Community",
+        "date": "2026-12-08",
+        "theme": "Restore separate limits",
+        "tone": "critical",
+        "title": "Plus subscriber requests independent usage limits",
+        "description": "A forum reply from OpenAI Support acknowledges the workflow concern and says there is no documented switch back after migration.",
+        "url": "https://community.openai.com/t/please-restore-the-independent-credit-limits-for-chat-and-codex/1427416"
+      }
+    ]
+  }
 }

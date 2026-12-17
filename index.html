@@ -14,6 +14,7 @@
     <div class="shell header-inner">
       <a class="wordmark" href="./" aria-label="ChatGPT Rollback Tracker home"><span class="mark" aria-hidden="true">↶</span><span>Rollback<span class="muted">Tracker</span></span></a>
       <nav aria-label="Primary">
+        <a href="#community">Community</a>
         <a href="#timeline">Timeline</a>
         <a href="#sources">Sources</a>
         <a href="https://github.com/gmax9619/chatgpt-rollback-tracker">GitHub ↗</a>
@@ -34,16 +35,18 @@
       </div>
       <p id="status-detail" class="hero-description">Loading the latest editorial review.</p>
       <div class="status-meta">
-        <span>Last policy review <strong id="reviewed">—</strong></span>
+        <span>Last editorial review <strong id="reviewed">—</strong></span>
+        <span id="monitor-hero">Automatic check pending</span>
         <span id="share-feedback" aria-live="polite"></span>
       </div>
     </section>
 
     <section class="metrics" aria-label="Policy at a glance">
       <article class="metric">
-        <span class="eyebrow">DAYS SINCE ANNOUNCEMENT</span>
-        <strong id="days" class="metric-value">—</strong>
+        <span class="eyebrow">TIME SINCE INTEGRATION ANNOUNCEMENT</span>
+        <strong id="days" class="metric-value elapsed">—</strong>
         <span id="announced" class="muted">Public announcement</span>
+        <span class="muted">Elapsed from 00:00 UTC on the announcement date; exact rollout time is unknown.</span>
       </article>
       <article class="metric">
         <span class="eyebrow">PLUS ROLLOUT</span>
@@ -52,9 +55,38 @@
       </article>
       <article class="metric">
         <span class="eyebrow">POLICY MONITOR</span>
-        <strong class="metric-value metric-text">Source checks</strong>
+        <strong id="monitor-value" class="metric-value metric-text">Awaiting check</strong>
+        <span id="monitor-time" class="muted">No automatic result loaded yet</span>
         <a href="https://github.com/gmax9619/chatgpt-rollback-tracker/actions" class="muted">View GitHub Actions ↗</a>
       </article>
+    </section>
+
+    <section class="dashboard-section" id="policy" aria-labelledby="policy-heading">
+      <div class="section-heading"><h2 id="policy-heading">Current policy</h2><span class="muted" id="policy-review">Editorial review</span></div>
+      <div class="facts" id="policy-facts"></div>
+      <div class="monitor-panel">
+        <div class="panel-head"><h3>Official source checks</h3><span id="monitor-state" class="tag">Pending</span></div>
+        <p id="monitor-explanation" class="muted">Checking the published monitoring feed…</p>
+        <div id="source-checks" class="check-list"></div>
+        <p class="muted fine-print">Checks run approximately every 30 minutes. Expected wording is a signal, not proof that every policy detail is unchanged. A changed or unavailable source requires human review.</p>
+        <a href="https://github.com/gmax9619/chatgpt-rollback-tracker/actions/workflows/check-policy.yml" class="source-link">View monitoring runs ↗</a>
+      </div>
+    </section>
+
+    <section class="dashboard-section" id="community" aria-labelledby="community-heading">
+      <div class="section-heading"><h2 id="community-heading">Community pulse</h2><span class="muted" id="community-review">Editorial highlights</span></div>
+      <div class="pulse-intro">
+        <div><span class="eyebrow">WHAT PEOPLE ARE SAYING</span><h3 id="pulse-summary">Loading discussion highlights…</h3><p id="pulse-note" class="muted"></p></div>
+      </div>
+      <div id="community-posts" class="post-grid"></div>
+      <div class="monitor-panel issue-panel">
+        <div class="panel-head"><h3>Recent Codex issue activity</h3><span id="issue-count" class="tag">Pending</span></div>
+        <p id="issue-note" class="muted">Waiting for the automated search.</p>
+        <div id="issue-list" class="check-list"></div>
+        <a id="issue-search" href="https://github.com/openai/codex/issues" class="source-link">Browse Codex issues ↗</a>
+        <p class="muted fine-print">Keyword-matched reports from the public issue tracker, including questions and possible bugs. Not a sentiment survey or a verified defect count.</p>
+      </div>
+      <div class="community-links"><a class="source-link" href="https://www.reddit.com/r/ChatGPT/">Reddit ↗</a><a class="source-link" href="https://community.openai.com/">OpenAI Developer Community ↗</a><a class="source-link" href="https://github.com/gmax9619/chatgpt-rollback-tracker/issues">Suggest a source ↗</a></div>
     </section>
 
     <div class="columns">
@@ -68,7 +100,7 @@
         <div class="method">
           <h3>How this works</h3>
           <p>We track official statements and distinguish them from community reports. A change to a help page or a quota reset is not, by itself, a policy reversal.</p>
-          <p>Scheduled checks flag changes in selected policy language for manual review. This dashboard is an editorial snapshot, not a live account quota meter or a prediction.</p>
+          <p>Scheduled checks publish machine-readable results separately from the editorial review. The dashboard is not a live account quota meter, public-opinion poll or prediction.</p>
           <a href="https://github.com/gmax9619/chatgpt-rollback-tracker/issues">Report an update or correction ↗</a>
         </div>
       </aside>

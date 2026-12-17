@@ -18,15 +18,23 @@ Open http://localhost:8000. Use a local HTTP server rather than opening the HTML
 
 - `index.html`: structure
 - `style.css`: responsive layout
-- `script.js`: renders the data and UTC calendar-day counter
-- `data/status.json`: editorial policy state, dates, linked timeline and sources
+- `script.js`: renders data, the elapsed reference clock, and refreshes the monitor feed every five minutes
+- `data/status.json`: editorial policy state, dates, policy facts, linked timeline, sources, and curated community highlights
 
 ## Editorial policy
 
-Update `data/status.json` only after checking the linked official sources. Allowed states: `not-reversed`, `reversed`, `partial`, `unknown`. Use UTC calendar dates. Do not infer a reversal from a reset or a community post alone; clearly label community reports. Site displays the last editorial review, not the last automated check. Do not publish account details, secrets, or unverified cancellation totals.
+Update `data/status.json` only after checking the linked official sources. Allowed states: `not-reversed`, `reversed`, `partial`, `unknown`. Use UTC calendar dates. Do not infer a reversal from a reset or a community post alone; clearly label community reports. The site distinguishes the last editorial review from the last automated check. The elapsed clock uses 00:00 UTC on the announcement date as a reference; it does not claim an exact start time for a staged rollout. Do not publish account details, secrets, or unverified cancellation totals.
 
 ## Automated source checks
 
-The scheduled workflow runs a small dependency-free Python script to check for selected policy language on public official sources. If a source is unavailable or expected language is missing, it fails for manual review. It cannot conclusively determine whether or when a policy changed. Check the Actions tab, and run the workflow manually when needed. The workflow does not overwrite the editorial status.
+The scheduled workflow runs a dependency-free Python script about twice per hour. It checks selected phrases in two official articles and searches the public Codex issue tracker for issues created within the trailing seven calendar days (no earlier than the announcement) containing "shared usage". Search matches include both complaints and questions; this is not a count of verified bugs or users.
 
-GitHub Pages publishes the main branch. Review and push changes to publish updated status.
+The workflow writes its results, including timestamps and errors, to `monitor.json` on the separate `monitor-data` branch. The website reads that public JSON directly and refreshes it every five minutes. This avoids dependence on Pages rebuilding for bot commits: GitHub Pages publishes the main branch only. GitHub Actions schedules may be delayed; results older than two hours are marked stale. The workflow uses the repository's temporary GitHub token, not a personal access token. A workflow success means the snapshot was published, not that all sources matched.
+
+Missing phrases or unavailable sources are shown as requiring review, not as proof of a rollback. The workflow never overwrites the editorial status. Read the original sources and update `data/status.json` after verification.
+
+## Community highlights
+
+The Reddit and developer community posts are manually reviewed editorial examples, with score snapshots and dates. They are not a random sample, and their scores do not establish the number of affected users or overall cancellation rates. Add or refresh examples by editing the community object in `data/status.json`, always linking the original post and recording the review date. The live Codex issue search is separate. Reddit live collection would require a supported API integration; it is not enabled.
+
+Review and push editorial and UI changes to main to publish the site.
