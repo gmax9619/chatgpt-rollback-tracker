@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-17T09:41:18Z",
+  "checkedAt": "2026-12-17T16:04:48Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -23,6 +23,30 @@
     "since": "2026-12-14",
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-14+%22shared+usage%22&type=issues",
     "issues": [
+      {
+        "number": 68863,
+        "title": "Shared ChatGPT/Codex allowances need enforceable compute budgets and cost-aware agent delegation",
+        "url": "https://github.com/openai/codex/issues/68863",
+        "createdAt": "2026-12-17T14:27:00Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 68852,
+        "title": "Weekly usage limit instantly dropped from 27% to 0% after upgrading from Plus to Pro $100",
+        "url": "https://github.com/openai/codex/issues/68852",
+        "createdAt": "2026-12-17T13:51:18Z",
+        "state": "open",
+        "comments": 0
+      },
+      {
+        "number": 68839,
+        "title": "Abnormally rapid shared quota depletion on ChatGPT Plus – GPT-6.3 Astra Medium and 45.6% unknown usage attribution",
+        "url": "https://github.com/openai/codex/issues/68839",
+        "createdAt": "2026-12-17T13:00:54Z",
+        "state": "open",
+        "comments": 2
+      },
       {
         "number": 68770,
         "title": "ChatGPT Plus subscription severely downgraded by shared usage limits – restore separate ChatGPT and Codex allowances",
@@ -62,33 +86,9 @@
         "createdAt": "2026-12-16T16:56:40Z",
         "state": "open",
         "comments": 4
-      },
-      {
-        "number": 68593,
-        "title": "[Pro 100] Urgent: weekly allowance 52% → 0% and reset postponed Dec 19 → Dec 22 during deployment recovery",
-        "url": "https://github.com/openai/codex/issues/68593",
-        "createdAt": "2026-12-16T16:41:10Z",
-        "state": "open",
-        "comments": 2
-      },
-      {
-        "number": 68591,
-        "title": "PROPOSAL TO OPENAI — FAIR ALLOWANCES, TRANSPARENCY AND TRUST PROPOSAL TO OPENAI — FAIR ALLOWANCES, TRANSPARENCY AND TRUST",
-        "url": "https://github.com/openai/codex/issues/68591",
-        "createdAt": "2026-12-16T16:35:16Z",
-        "state": "closed",
-        "comments": 2
-      },
-      {
-        "number": 68583,
-        "title": "Shared ChatGPT/Codex weekly allowance decreases overnight with no active usage (Plus)",
-        "url": "https://github.com/openai/codex/issues/68583",
-        "createdAt": "2026-12-16T16:15:22Z",
-        "state": "open",
-        "comments": 3
       }
     ],
-    "total": 35,
+    "total": 39,
     "incomplete": false
   }
 }
