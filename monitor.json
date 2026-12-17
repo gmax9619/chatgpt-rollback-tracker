@@ -1,12 +1,94 @@
 {
   "schema": 1,
-  "checkedAt": null,
+  "checkedAt": "2026-12-17T03:06:24Z",
   "policy": {
-    "state": "pending",
-    "sources": []
+    "state": "matched",
+    "sources": [
+      {
+        "name": "Shared usage policy",
+        "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
+        "state": "matched",
+        "missing": []
+      },
+      {
+        "name": "Usage guidance",
+        "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-chatgpt-and-codex",
+        "state": "matched",
+        "missing": []
+      }
+    ]
   },
   "community": {
-    "state": "pending",
-    "issues": []
+    "state": "ok",
+    "since": "2026-12-14",
+    "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-14+%22shared+usage%22&type=issues",
+    "issues": [
+      {
+        "number": 68617,
+        "title": "Stop forcing ChatGPT and Codex to share usage limits!",
+        "url": "https://github.com/openai/codex/issues/68617",
+        "createdAt": "2026-12-16T18:41:23Z",
+        "state": "open",
+        "comments": 4
+      },
+      {
+        "number": 68599,
+        "title": "Critical business disruption – GPT-6.2 rollout, excessive usage consumption and shared project restrictions",
+        "url": "https://github.com/openai/codex/issues/68599",
+        "createdAt": "2026-12-16T16:56:40Z",
+        "state": "open",
+        "comments": 3
+      },
+      {
+        "number": 68593,
+        "title": "[Pro 100] Urgent: weekly allowance 52% → 0% and reset postponed Dec 19 → Dec 22 during deployment recovery",
+        "url": "https://github.com/openai/codex/issues/68593",
+        "createdAt": "2026-12-16T16:41:10Z",
+        "state": "open",
+        "comments": 2
+      },
+      {
+        "number": 68591,
+        "title": "PROPOSAL TO OPENAI — FAIR ALLOWANCES, TRANSPARENCY AND TRUST PROPOSAL TO OPENAI — FAIR ALLOWANCES, TRANSPARENCY AND TRUST",
+        "url": "https://github.com/openai/codex/issues/68591",
+        "createdAt": "2026-12-16T16:35:16Z",
+        "state": "closed",
+        "comments": 2
+      },
+      {
+        "number": 68583,
+        "title": "Shared ChatGPT/Codex weekly allowance decreases overnight with no active usage (Plus)",
+        "url": "https://github.com/openai/codex/issues/68583",
+        "createdAt": "2026-12-16T16:15:22Z",
+        "state": "open",
+        "comments": 3
+      },
+      {
+        "number": 68574,
+        "title": "[Pro 500] Dec 15 usage shifts from 67.4% to 94.9% Unknown across snapshots as weekly allowance falls from 99% to 32%",
+        "url": "https://github.com/openai/codex/issues/68574",
+        "createdAt": "2026-12-16T15:33:01Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 68541,
+        "title": "Lack of Transparency, Unilateral Contract Modification Without Prior Notice, and Improper Quota Charges for System Failures",
+        "url": "https://github.com/openai/codex/issues/68541",
+        "createdAt": "2026-12-16T13:15:02Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 68537,
+        "title": "ChatGPT Plus shared quota regression report: 40% of 5-hour allowance in ~4 minutes; missing current-day attribution",
+        "url": "https://github.com/openai/codex/issues/68537",
+        "createdAt": "2026-12-16T12:58:10Z",
+        "state": "open",
+        "comments": 4
+      }
+    ],
+    "total": 32,
+    "incomplete": false
   }
 }
