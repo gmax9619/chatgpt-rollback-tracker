@@ -45,6 +45,10 @@ The prayer button uses the public [Abacus counter API](https://v2.jasoncameron.d
 
 `wish.js` contains the counter UI and networking. To test writes, use a separate test namespace or stub the fetch response; do not inflate the public count.
 
+## Privacy and security
+
+The site uses a restrictive Content Security Policy and suppresses referrers. Shared links omit query parameters and fragments. Public monitoring requests omit credentials. The shared counter and GitHub still receive ordinary network metadata; no visitor account or personal token is required.
+
 ## Languages
 
 English is the default, with Korean and Japanese available in the header selector. The active choice is remembered in local storage (or for the current session where storage is unavailable). UI and curated content use the translation dictionary in `i18n.js`; the English `data/status.json` remains the canonical editorial file. When updating editorial copy, add its exact English string and Korean/Japanese translations to the dictionary. Untranslated new content falls back to English. Automatically fetched GitHub issue titles remain in their original language, while date, count, status, and surrounding labels are localized. Language changes re-render cached data, not the network request or wish counter state.

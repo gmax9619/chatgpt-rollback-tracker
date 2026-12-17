@@ -191,7 +191,7 @@ function renderMonitorFailure() {
 }
 async function loadMonitor() {
   try {
-    const response = await fetch(MONITOR_URL, { cache: "no-cache", signal: AbortSignal.timeout(15000) });
+    const response = await fetch(MONITOR_URL, { cache: "no-cache", credentials: "omit", referrerPolicy: "no-referrer", signal: AbortSignal.timeout(15000) });
     if (!response.ok) throw new Error("HTTP " + response.status);
     const data = await response.json();
     renderMonitor(data);
@@ -232,7 +232,10 @@ document.addEventListener("tracker:languagechange", () => {
 });
 element("share").addEventListener("click", async () => {
   try {
-    await navigator.clipboard.writeText(window.location.href.split("#")[0]);
+    const shareURL = new URL(window.location.href);
+    shareURL.search = "";
+    shareURL.hash = "";
+    await navigator.clipboard.writeText(shareURL.href);
     shareMessage = "Link copied.";
     element("share-feedback").textContent = t(shareMessage);
   } catch {
