@@ -6,8 +6,9 @@
   <meta name="description" content="Independent tracking of ChatGPT and Codex shared usage policy changes, official announcements, and community feedback.">
   <meta name="theme-color" content="#121416">
   <title>ChatGPT Rollback Tracker</title>
-  <link rel="stylesheet" href="./style.css?v=2">
+  <link rel="stylesheet" href="./style.css?v=3">
   <script src="./script.js?v=2" defer></script>
+  <script src="./wish.js?v=1" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -39,6 +40,21 @@
         <span id="monitor-hero">Automatic check pending</span>
         <span id="share-feedback" aria-live="polite"></span>
       </div>
+    </section>
+
+    <section class="wish-panel" id="wish" aria-labelledby="wish-heading">
+      <div class="wish-copy">
+        <h2 id="wish-heading">Pray for a rollback <span aria-hidden="true">🙏</span></h2>
+        <p>Let’s bring back separate usage limits. Leave a wish with the community.</p>
+        <p class="wish-fine">One wish per browser per UTC day. The count represents wishes, not verified people.</p>
+      </div>
+      <div class="wish-actions">
+        <div class="wish-counter"><strong id="wish-count">—</strong><span>community wishes</span></div>
+        <button class="wish-button" id="wish-button" type="button" disabled><span aria-hidden="true">🙏</span> <span id="wish-button-label">Loading…</span></button>
+        <p class="wish-feedback" id="wish-feedback" role="status">Loading shared counter…</p>
+        <button class="wish-refresh" id="wish-refresh" type="button">Refresh count</button>
+      </div>
+      <p class="wish-privacy">Shared counter powered by <a href="https://v2.jasoncameron.dev/abacus/" target="_blank" rel="noopener noreferrer">Abacus</a>. No sign-in or personal information requested.</p>
     </section>
 
     <section class="metrics" aria-label="Policy at a glance">
