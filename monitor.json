@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "checkedAt": null,
+  "policy": {
+    "state": "pending",
+    "sources": []
+  },
+  "community": {
+    "state": "pending",
+    "issues": []
+  }
+}
