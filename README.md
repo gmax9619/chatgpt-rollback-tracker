@@ -38,3 +38,9 @@ Missing phrases or unavailable sources are shown as requiring review, not as pro
 The Reddit and developer community posts are manually reviewed editorial examples, with score snapshots and dates. They are not a random sample, and their scores do not establish the number of affected users or overall cancellation rates. Add or refresh examples by editing the community object in `data/status.json`, always linking the original post and recording the review date. The live Codex issue search is separate. Reddit live collection would require a supported API integration; it is not enabled.
 
 Review and push editorial and UI changes to main to publish the site.
+
+## Community wishes
+
+The prayer button uses the public [Abacus counter API](https://v2.jasoncameron.dev/abacus/) at `gmax9619.github.io-chatgpt-rollback-tracker/wishes-v1`. Reading the count never increments it; only an explicit button click calls the hit endpoint. The count is shared among visitors and refreshed once per minute on an active tab. A local browser flag limits ordinary repeats to one per UTC day (session fallback if storage is unavailable). This is a lighthearted community counter, not a secure poll: storage can be cleared, and the public API can be called directly. No sign-in or personal details are requested, and requests omit credentials and referrer. The service receives ordinary network metadata such as IP addresses and has its own availability and retention limits. No developer token is stored in the frontend. If the service fails, the site shows an unavailable count rather than inventing a value.
+
+`wish.js` contains the counter UI and networking. To test writes, use a separate test namespace or stub the fetch response; do not inflate the public count.
