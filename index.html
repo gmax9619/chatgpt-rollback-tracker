@@ -6,20 +6,28 @@
   <meta name="description" content="Independent tracking of ChatGPT and Codex shared usage policy changes, official announcements, and community feedback.">
   <meta name="theme-color" content="#121416">
   <title>ChatGPT Rollback Tracker</title>
-  <link rel="stylesheet" href="./style.css?v=4">
-  <script src="./script.js?v=2" defer></script>
-  <script src="./wish.js?v=2" defer></script>
+  <link rel="stylesheet" href="./style.css?v=5">
+  <script src="./i18n.js?v=1" defer></script>
+  <script src="./script.js?v=3" defer></script>
+  <script src="./wish.js?v=3" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="wordmark" href="./" aria-label="ChatGPT Rollback Tracker home"><span class="mark" aria-hidden="true">↶</span><span>Rollback<span class="muted">Tracker</span></span></a>
-      <nav aria-label="Primary">
-        <a href="#community">Community</a>
-        <a href="#timeline">Timeline</a>
-        <a href="#sources">Sources</a>
+      <a class="wordmark" href="./" aria-label="ChatGPT Rollback Tracker home" data-i18n-aria="ChatGPT Rollback Tracker home"><span class="mark" aria-hidden="true">↶</span><span>Rollback<span class="muted">Tracker</span></span></a>
+      <div class="header-controls">
+      <nav aria-label="Primary" data-i18n-aria="Primary">
+        <a href="#community" data-i18n="Community">Community</a>
+        <a href="#timeline" data-i18n="Timeline">Timeline</a>
+        <a href="#sources" data-i18n="Sources">Sources</a>
         <a href="https://github.com/gmax9619/chatgpt-rollback-tracker">GitHub ↗</a>
       </nav>
+      <select id="language-select" class="language-select" aria-label="Language" data-i18n-aria="Language">
+        <option value="en">English</option>
+        <option value="ko">한국어</option>
+        <option value="ja">日本語</option>
+      </select>
+      </div>
     </div>
   </header>
 
@@ -27,96 +35,97 @@
     <section class="hero" aria-labelledby="headline">
       <div class="hero-top">
         <span class="eyebrow">CHATGPT / CODEX</span>
-        <button id="share" class="small-button" type="button">Copy link <span aria-hidden="true">↗</span></button>
+        <button id="share" class="small-button" type="button"><span data-i18n="Copy link">Copy link</span> <span aria-hidden="true">↗</span></button>
       </div>
-      <h1 id="headline">Has the shared usage policy been reversed?</h1>
+      <h1 id="headline" data-i18n="Has the shared usage policy been reversed?">Has the shared usage policy been reversed?</h1>
       <div class="hero-main">
         <div class="hero-result">
           <div class="status" id="status" data-state="unknown" role="status">
             <span class="status-dot" aria-hidden="true"></span>
-            <span id="status-label">Checking…</span>
+            <span id="status-label" data-i18n="Checking…">Checking…</span>
           </div>
-          <p id="status-detail" class="hero-description">Loading the latest editorial review.</p>
+          <p id="status-detail" class="hero-description" data-i18n="Loading the latest editorial review.">Loading the latest editorial review.</p>
         </div>
         <section class="wish-panel" id="wish" aria-labelledby="wish-heading">
-          <h2 id="wish-heading">Pray for a rollback</h2>
+          <h2 id="wish-heading" data-i18n="Pray for a rollback">Pray for a rollback</h2>
           <div class="wish-actions">
-            <div class="wish-counter"><strong id="wish-count">—</strong><span>community wishes</span></div>
-            <button class="wish-button" id="wish-button" type="button" disabled><span aria-hidden="true">🙏</span> <span id="wish-button-label">Loading…</span></button>
-            <p class="wish-feedback" id="wish-feedback" role="status">Loading shared counter…</p>
-            <button class="wish-refresh" id="wish-refresh" type="button">Refresh count</button>
+            <div class="wish-counter"><strong id="wish-count">—</strong><span data-i18n="community wishes">community wishes</span></div>
+            <button class="wish-button" id="wish-button" type="button" disabled><span aria-hidden="true">🙏</span> <span id="wish-button-label" data-i18n="Loading…">Loading…</span></button>
+            <p class="wish-feedback" id="wish-feedback" role="status" data-i18n="Loading shared counter…">Loading shared counter…</p>
+            <button class="wish-refresh" id="wish-refresh" type="button" data-i18n="Refresh count">Refresh count</button>
           </div>
-          <p class="wish-privacy">Counter by <a href="https://v2.jasoncameron.dev/abacus/" target="_blank" rel="noopener noreferrer">Abacus</a>. Counts wishes, not unique people.</p>
+          <p class="wish-privacy"><span data-i18n="Counter by">Counter by</span> <a href="https://v2.jasoncameron.dev/abacus/" target="_blank" rel="noopener noreferrer">Abacus</a>. <span data-i18n="Counts wishes, not unique people.">Counts wishes, not unique people.</span></p>
         </section>
       </div>
       <div class="status-meta">
-        <span>Last editorial review <strong id="reviewed">—</strong></span>
-        <span id="monitor-hero">Automatic check pending</span>
+        <span><span data-i18n="Last editorial review">Last editorial review</span> <strong id="reviewed">—</strong></span>
+        <span id="monitor-hero" data-i18n="Automatic check pending">Automatic check pending</span>
         <span id="share-feedback" aria-live="polite"></span>
       </div>
     </section>
 
-    <section class="metrics" aria-label="Policy at a glance">
+    <section class="metrics" aria-label="Policy at a glance" data-i18n-aria="Policy at a glance">
       <article class="metric">
-        <span class="eyebrow">TIME SINCE INTEGRATION ANNOUNCEMENT</span>
+        <span class="eyebrow" data-i18n="TIME SINCE INTEGRATION ANNOUNCEMENT">TIME SINCE INTEGRATION ANNOUNCEMENT</span>
         <strong id="days" class="metric-value elapsed">—</strong>
-        <span id="announced" class="muted">Public announcement</span>
-        <span class="muted">Elapsed from 00:00 UTC on the announcement date; exact rollout time is unknown.</span>
+        <span id="announced" class="muted" data-i18n="Public announcement">Public announcement</span>
+        <span class="muted" data-i18n="Elapsed from 00:00 UTC on the announcement date; exact rollout time is unknown.">Elapsed from 00:00 UTC on the announcement date; exact rollout time is unknown.</span>
       </article>
       <article class="metric">
-        <span class="eyebrow">PLUS ROLLOUT</span>
+        <span class="eyebrow" data-i18n="PLUS ROLLOUT">PLUS ROLLOUT</span>
         <strong class="metric-value metric-text" id="rollout">—</strong>
         <span id="rollout-note" class="muted"></span>
       </article>
       <article class="metric">
-        <span class="eyebrow">POLICY MONITOR</span>
-        <strong id="monitor-value" class="metric-value metric-text">Awaiting check</strong>
-        <span id="monitor-time" class="muted">No automatic result loaded yet</span>
-        <a href="https://github.com/gmax9619/chatgpt-rollback-tracker/actions" class="muted">View GitHub Actions ↗</a>
+        <span class="eyebrow" data-i18n="POLICY MONITOR">POLICY MONITOR</span>
+        <strong id="monitor-value" class="metric-value metric-text" data-i18n="Awaiting check">Awaiting check</strong>
+        <span id="monitor-time" class="muted" data-i18n="No automatic result loaded yet">No automatic result loaded yet</span>
+        <a href="https://github.com/gmax9619/chatgpt-rollback-tracker/actions" class="muted" data-i18n="View GitHub Actions ↗">View GitHub Actions ↗</a>
       </article>
     </section>
 
     <section class="dashboard-section" id="policy" aria-labelledby="policy-heading">
-      <div class="section-heading"><h2 id="policy-heading">Current policy</h2><span class="muted" id="policy-review">Editorial review</span></div>
+      <div class="section-heading"><h2 id="policy-heading" data-i18n="Current policy">Current policy</h2><span class="muted" id="policy-review" data-i18n="Editorial review">Editorial review</span></div>
       <div class="facts" id="policy-facts"></div>
       <div class="monitor-panel">
-        <div class="panel-head"><h3>Official source checks</h3><span id="monitor-state" class="tag">Pending</span></div>
-        <p id="monitor-explanation" class="muted">Checking the published monitoring feed…</p>
+        <div class="panel-head"><h3 data-i18n="Official source checks">Official source checks</h3><span id="monitor-state" class="tag" data-i18n="Pending">Pending</span></div>
+        <p id="monitor-explanation" class="muted" data-i18n="Checking the published monitoring feed…">Checking the published monitoring feed…</p>
         <div id="source-checks" class="check-list"></div>
-        <p class="muted fine-print">Checks run approximately every 30 minutes. Expected wording is a signal, not proof that every policy detail is unchanged. A changed or unavailable source requires human review.</p>
-        <a href="https://github.com/gmax9619/chatgpt-rollback-tracker/actions/workflows/check-policy.yml" class="source-link">View monitoring runs ↗</a>
+        <p class="muted fine-print" data-i18n="Checks run approximately every 30 minutes. Expected wording is a signal, not proof that every policy detail is unchanged. A changed or unavailable source requires human review.">Checks run approximately every 30 minutes. Expected wording is a signal, not proof that every policy detail is unchanged. A changed or unavailable source requires human review.</p>
+        <a href="https://github.com/gmax9619/chatgpt-rollback-tracker/actions/workflows/check-policy.yml" class="source-link" data-i18n="View monitoring runs ↗">View monitoring runs ↗</a>
       </div>
     </section>
 
     <section class="dashboard-section" id="community" aria-labelledby="community-heading">
-      <div class="section-heading"><h2 id="community-heading">Community pulse</h2><span class="muted" id="community-review">Editorial highlights</span></div>
+      <div class="section-heading"><h2 id="community-heading" data-i18n="Community pulse">Community pulse</h2><span class="muted" id="community-review" data-i18n="Editorial highlights">Editorial highlights</span></div>
       <div class="pulse-intro">
-        <div><span class="eyebrow">WHAT PEOPLE ARE SAYING</span><h3 id="pulse-summary">Loading discussion highlights…</h3><p id="pulse-note" class="muted"></p></div>
+        <div><span class="eyebrow" data-i18n="WHAT PEOPLE ARE SAYING">WHAT PEOPLE ARE SAYING</span><h3 id="pulse-summary" data-i18n="Loading discussion highlights…">Loading discussion highlights…</h3><p id="pulse-note" class="muted"></p></div>
       </div>
       <div id="community-posts" class="post-grid"></div>
       <div class="monitor-panel issue-panel">
-        <div class="panel-head"><h3>Recent Codex issue activity</h3><span id="issue-count" class="tag">Pending</span></div>
-        <p id="issue-note" class="muted">Waiting for the automated search.</p>
+        <div class="panel-head"><h3 data-i18n="Recent Codex issue activity">Recent Codex issue activity</h3><span id="issue-count" class="tag" data-i18n="Pending">Pending</span></div>
+        <p id="issue-note" class="muted" data-i18n="Waiting for the automated search.">Waiting for the automated search.</p>
         <div id="issue-list" class="check-list"></div>
-        <a id="issue-search" href="https://github.com/openai/codex/issues" class="source-link">Browse Codex issues ↗</a>
-        <p class="muted fine-print">Keyword-matched reports from the public issue tracker, including questions and possible bugs. Not a sentiment survey or a verified defect count.</p>
+        <a id="issue-search" href="https://github.com/openai/codex/issues" class="source-link" data-i18n="Browse Codex issues ↗">Browse Codex issues ↗</a>
+        <p class="muted fine-print" data-i18n="Keyword-matched reports from the public issue tracker, including questions and possible bugs. Not a sentiment survey or a verified defect count.">Keyword-matched reports from the public issue tracker, including questions and possible bugs. Not a sentiment survey or a verified defect count.</p>
+        <p class="muted fine-print" data-i18n="Live issue titles are shown in their original language.">Live issue titles are shown in their original language.</p>
       </div>
-      <div class="community-links"><a class="source-link" href="https://www.reddit.com/r/ChatGPT/">Reddit ↗</a><a class="source-link" href="https://community.openai.com/">OpenAI Developer Community ↗</a><a class="source-link" href="https://github.com/gmax9619/chatgpt-rollback-tracker/issues">Suggest a source ↗</a></div>
+      <div class="community-links"><a class="source-link" href="https://www.reddit.com/r/ChatGPT/">Reddit ↗</a><a class="source-link" href="https://community.openai.com/">OpenAI Developer Community ↗</a><a class="source-link" href="https://github.com/gmax9619/chatgpt-rollback-tracker/issues" data-i18n="Suggest a source ↗">Suggest a source ↗</a></div>
     </section>
 
     <div class="columns">
       <section id="timeline" aria-labelledby="timeline-heading">
-        <div class="section-heading"><h2 id="timeline-heading">Timeline</h2><span class="muted">Latest first</span></div>
+        <div class="section-heading"><h2 id="timeline-heading" data-i18n="Timeline">Timeline</h2><span class="muted" data-i18n="Latest first">Latest first</span></div>
         <div id="events" class="timeline"></div>
       </section>
       <aside id="sources" aria-labelledby="sources-heading">
-        <div class="section-heading"><h2 id="sources-heading">Sources</h2></div>
+        <div class="section-heading"><h2 id="sources-heading" data-i18n="Sources">Sources</h2></div>
         <div id="source-list" class="source-list"></div>
         <div class="method">
-          <h3>How this works</h3>
-          <p>We track official statements and distinguish them from community reports. A change to a help page or a quota reset is not, by itself, a policy reversal.</p>
-          <p>Scheduled checks publish machine-readable results separately from the editorial review. The dashboard is not a live account quota meter, public-opinion poll or prediction.</p>
-          <a href="https://github.com/gmax9619/chatgpt-rollback-tracker/issues">Report an update or correction ↗</a>
+          <h3 data-i18n="How this works">How this works</h3>
+          <p data-i18n="We track official statements and distinguish them from community reports. A change to a help page or a quota reset is not, by itself, a policy reversal.">We track official statements and distinguish them from community reports. A change to a help page or a quota reset is not, by itself, a policy reversal.</p>
+          <p data-i18n="Scheduled checks publish machine-readable results separately from the editorial review. The dashboard is not a live account quota meter, public-opinion poll or prediction.">Scheduled checks publish machine-readable results separately from the editorial review. The dashboard is not a live account quota meter, public-opinion poll or prediction.</p>
+          <a href="https://github.com/gmax9619/chatgpt-rollback-tracker/issues" data-i18n="Report an update or correction ↗">Report an update or correction ↗</a>
         </div>
       </aside>
     </div>
@@ -124,8 +133,8 @@
   </main>
 
   <footer class="shell footer">
-    <span>Independent community project. Not affiliated with OpenAI.</span>
-    <a href="https://github.com/gmax9619/chatgpt-rollback-tracker">Open source on GitHub ↗</a>
+    <span data-i18n="Independent community project. Not affiliated with OpenAI.">Independent community project. Not affiliated with OpenAI.</span>
+    <a href="https://github.com/gmax9619/chatgpt-rollback-tracker" data-i18n="Open source on GitHub ↗">Open source on GitHub ↗</a>
   </footer>
 </body>
 </html>
