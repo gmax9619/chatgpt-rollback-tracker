@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-17T16:04:48Z",
+  "checkedAt": "2026-12-17T20:32:41Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -24,6 +24,14 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-14+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 68889,
+        "title": "ChatGPT has become significantly worse after the Chat and Work unification",
+        "url": "https://github.com/openai/codex/issues/68889",
+        "createdAt": "2026-12-17T16:31:08Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
         "number": 68863,
         "title": "Shared ChatGPT/Codex allowances need enforceable compute budgets and cost-aware agent delegation",
         "url": "https://github.com/openai/codex/issues/68863",
@@ -45,7 +53,7 @@
         "url": "https://github.com/openai/codex/issues/68839",
         "createdAt": "2026-12-17T13:00:54Z",
         "state": "open",
-        "comments": 2
+        "comments": 3
       },
       {
         "number": 68770,
@@ -72,14 +80,6 @@
         "comments": 3
       },
       {
-        "number": 68617,
-        "title": "Stop forcing ChatGPT and Codex to share usage limits!",
-        "url": "https://github.com/openai/codex/issues/68617",
-        "createdAt": "2026-12-16T18:41:23Z",
-        "state": "open",
-        "comments": 4
-      },
-      {
         "number": 68599,
         "title": "Critical business disruption – GPT-6.2 rollout, excessive usage consumption and shared project restrictions",
         "url": "https://github.com/openai/codex/issues/68599",
@@ -88,7 +88,7 @@
         "comments": 4
       }
     ],
-    "total": 39,
+    "total": 41,
     "incomplete": false
   }
 }
