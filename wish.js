@@ -16,15 +16,26 @@
   let readPending = false;
   let available = false;
   let requestVersion = 0;
+  let currentCount = null;
+  let messageKey = "Loading shared counter…";
+  let messageTone = "";
+  let messageValues = {};
+  const t = (key, values) => TrackerI18n.t(key, values);
 
-  function note(message, tone = "") {
-    feedback.textContent = message;
-    feedback.dataset.tone = tone;
+  function renderNote() {
+    feedback.textContent = typeof messageKey === "function" ? messageKey() : t(messageKey, messageValues);
+    feedback.dataset.tone = messageTone;
+  }
+  function note(message, tone = "", values = {}) {
+    messageKey = message;
+    messageTone = tone;
+    messageValues = values;
+    renderNote();
   }
   function updateButton() {
     button.disabled = !available;
     refresh.disabled = sending || readPending;
-    label.textContent = available ? "Pray for rollback" : readPending ? "Loading…" : "Counter unavailable";
+    label.textContent = t(available ? "Pray for rollback" : readPending ? "Loading…" : "Counter unavailable");
   }
   async function counterRequest(action) {
     const response = await fetch(endpoint + "/" + action + "/" + counterPath, {
@@ -40,7 +51,7 @@
     if (!Number.isSafeInteger(data.value) || data.value < 0) throw new Error("Invalid counter value");
     return data.value;
   }
-  function showCount(value) { count.textContent = value.toLocaleString("en-US"); }
+  function showCount(value) { currentCount = value; count.textContent = value === null ? "—" : value.toLocaleString(TrackerI18n.locale()); }
 
   async function readCount() {
     if (sending || readPending) return;
@@ -57,7 +68,7 @@
     } catch (error) {
       if (version !== requestVersion) return;
       available = false;
-      count.textContent = "—";
+      showCount(null);
       note("Shared counter is temporarily unavailable. Try refreshing.", "warning");
       console.warn("Unable to read wish counter:", error);
     } finally {
@@ -77,17 +88,17 @@
     try {
       while (queued > 0) {
         queued--;
-        note(queued ? "Sending wish · " + queued + " more in queue" : "Sending wish…");
+        note(queued ? "Sending wish · {n} more in queue" : "Sending wish…", "", {n:queued});
         const value = await counterRequest("hit");
         showCount(value);
         confirmed++;
       }
-      note(confirmed === 1 ? "Wish counted! 🙏" : confirmed + " wishes counted! 🙏", "good");
+      note(confirmed === 1 ? "Wish counted! 🙏" : "{n} wishes counted! 🙏", "good", {n:confirmed});
     } catch (error) {
       const unsent = queued;
       queued = 0;
       available = false;
-      note("Could not confirm the last wish. " + (unsent ? unsent + " queued wishes were not sent. " : "") + "Refresh before trying again.", "warning");
+      note(() => [t("Could not confirm the last wish."), unsent ? t("{n} queued wishes were not sent.", {n:unsent}) : "", t("Refresh before trying again.")].filter(Boolean).join(" "), "warning");
       console.warn("Unable to confirm wish:", error);
     } finally {
       sending = false;
@@ -101,6 +112,11 @@
     sendWishes();
   });
   refresh.addEventListener("click", readCount);
+  document.addEventListener("tracker:languagechange", () => {
+    showCount(currentCount);
+    updateButton();
+    renderNote();
+  });
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden) { updateButton(); readCount(); }
   });
