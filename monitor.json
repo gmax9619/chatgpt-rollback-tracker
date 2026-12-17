@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-17T03:06:24Z",
+  "checkedAt": "2026-12-17T09:41:18Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -24,6 +24,30 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-14+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 68770,
+        "title": "ChatGPT Plus subscription severely downgraded by shared usage limits – restore separate ChatGPT and Codex allowances",
+        "url": "https://github.com/openai/codex/issues/68770",
+        "createdAt": "2026-12-17T07:10:59Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 68752,
+        "title": "[Plus][Windows] Unexplained loss of 471.92 credits, abnormal quota depletion, GPT-6.3 Astra and CLI attribution inconsistent with 1,321 local response records",
+        "url": "https://github.com/openai/codex/issues/68752",
+        "createdAt": "2026-12-17T05:27:22Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 68683,
+        "title": "Unexpected rapid token consumption for \"GPT-6.2 Astra mittel\"",
+        "url": "https://github.com/openai/codex/issues/68683",
+        "createdAt": "2026-12-16T23:37:44Z",
+        "state": "open",
+        "comments": 3
+      },
+      {
         "number": 68617,
         "title": "Stop forcing ChatGPT and Codex to share usage limits!",
         "url": "https://github.com/openai/codex/issues/68617",
@@ -37,7 +61,7 @@
         "url": "https://github.com/openai/codex/issues/68599",
         "createdAt": "2026-12-16T16:56:40Z",
         "state": "open",
-        "comments": 3
+        "comments": 4
       },
       {
         "number": 68593,
@@ -62,33 +86,9 @@
         "createdAt": "2026-12-16T16:15:22Z",
         "state": "open",
         "comments": 3
-      },
-      {
-        "number": 68574,
-        "title": "[Pro 500] Dec 15 usage shifts from 67.4% to 94.9% Unknown across snapshots as weekly allowance falls from 99% to 32%",
-        "url": "https://github.com/openai/codex/issues/68574",
-        "createdAt": "2026-12-16T15:33:01Z",
-        "state": "open",
-        "comments": 1
-      },
-      {
-        "number": 68541,
-        "title": "Lack of Transparency, Unilateral Contract Modification Without Prior Notice, and Improper Quota Charges for System Failures",
-        "url": "https://github.com/openai/codex/issues/68541",
-        "createdAt": "2026-12-16T13:15:02Z",
-        "state": "open",
-        "comments": 1
-      },
-      {
-        "number": 68537,
-        "title": "ChatGPT Plus shared quota regression report: 40% of 5-hour allowance in ~4 minutes; missing current-day attribution",
-        "url": "https://github.com/openai/codex/issues/68537",
-        "createdAt": "2026-12-16T12:58:10Z",
-        "state": "open",
-        "comments": 4
       }
     ],
-    "total": 32,
+    "total": 35,
     "incomplete": false
   }
 }
