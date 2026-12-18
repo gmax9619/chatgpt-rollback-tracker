@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-18T05:11:48Z",
+  "checkedAt": "2026-12-18T11:20:02Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -23,6 +23,14 @@
     "since": "2026-12-14",
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-14+%22shared+usage%22&type=issues",
     "issues": [
+      {
+        "number": 69096,
+        "title": "[Windows][Plus] Weekly resets_at rolled backwards by 8h46m to pre-reset window & jumped 58% -> 100% with 0 usage during unified pool switch-over",
+        "url": "https://github.com/openai/codex/issues/69096",
+        "createdAt": "2026-12-18T09:02:00Z",
+        "state": "open",
+        "comments": 1
+      },
       {
         "number": 68996,
         "title": "Shared ChatGPT and Codex Usage Limits: The Astonishing Degradation of Plus into a Glorified Demo Trial",
@@ -78,17 +86,9 @@
         "createdAt": "2026-12-17T14:27:00Z",
         "state": "open",
         "comments": 1
-      },
-      {
-        "number": 68852,
-        "title": "Weekly usage limit instantly dropped from 27% to 0% after upgrading from Plus to Pro $100",
-        "url": "https://github.com/openai/codex/issues/68852",
-        "createdAt": "2026-12-17T13:51:18Z",
-        "state": "open",
-        "comments": 0
       }
     ],
-    "total": 47,
+    "total": 48,
     "incomplete": false
   }
 }
