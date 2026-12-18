@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-18T20:28:40Z",
+  "checkedAt": "2026-12-18T23:52:29Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -48,6 +48,14 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-14+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 69267,
+        "title": "[Plus][Windows][Codex Desktop] GPT-6.2 Sol quota depletion accelerated after December usage rollout — before/after local telemetry",
+        "url": "https://github.com/openai/codex/issues/69267",
+        "createdAt": "2026-12-18T23:46:07Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
         "number": 69208,
         "title": "I am extremely dissatisfied with the recent changes to ChatGPT",
         "url": "https://github.com/openai/codex/issues/69208",
@@ -61,7 +69,7 @@
         "url": "https://github.com/openai/codex/issues/69191",
         "createdAt": "2026-12-18T17:27:03Z",
         "state": "open",
-        "comments": 1
+        "comments": 2
       },
       {
         "number": 69189,
@@ -102,17 +110,9 @@
         "createdAt": "2026-12-18T09:02:00Z",
         "state": "open",
         "comments": 1
-      },
-      {
-        "number": 69052,
-        "title": "Projects Reasoning level stuck on instant. Only model Astra six point two",
-        "url": "https://github.com/openai/codex/issues/69052",
-        "createdAt": "2026-12-18T05:23:23Z",
-        "state": "open",
-        "comments": 4
       }
     ],
-    "total": 57,
+    "total": 58,
     "incomplete": false
   }
 }
