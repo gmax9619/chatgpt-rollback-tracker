@@ -1,12 +1,14 @@
 name: Check official policy sources
 on:
   schedule:
-    - cron: '13,43 * * * *'
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - 'scripts/check_policy.py'
+      - 'scripts/test_check_policy.py'
+      - 'data/status.json'
       - '.github/workflows/check-policy.yml'
 permissions:
   contents: write
@@ -23,6 +25,8 @@ jobs:
         with:
           ref: monitor-data
           path: monitor-output
+      - name: Test monitoring logic
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
       - name: Generate public source and community snapshot
         env:
           GITHUB_TOKEN: ${{ github.token }}

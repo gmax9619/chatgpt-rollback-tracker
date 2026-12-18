@@ -2,6 +2,8 @@
 const t = (key, values) => TrackerI18n.t(key, values);
 const locale = () => TrackerI18n.locale();
 let lastEditorial = null;
+let lastMonitor = null;
+let monitorInFlight = false;
 let editorialLoadFailed = false;
 let monitorLoadFailed = false;
 let shareMessage = "";
@@ -40,12 +42,40 @@ function updateElapsed() {
     m: String(minutes % 60).padStart(2, "0")
   }) : "—";
 }
+const editorialStates = { "not-reversed": "NO.", reversed: "YES.", partial: "PARTIAL.", unknown: "UNKNOWN." };
+function monitorAssessment(data, failed, now = Date.now()) {
+  if (failed) return "failure";
+  if (!data || data.schema !== 1 || !data.policy || !data.community) return "pending";
+  const checked = Date.parse(data.checkedAt);
+  if (!Number.isFinite(checked) || checked > now + 5 * 60 * 1000) return "pending";
+  if (now - checked > 2 * 60 * 60 * 1000) return "stale";
+  if (data.policy.state === "review") return "review";
+  if (data.policy.state !== "matched") return "unavailable";
+  // Older snapshots do not yet include all the new official watches.
+  const sources = data.policy.sources || [];
+  if (sources.length < 4 || sources.some(source => !source.fingerprint || source.state !== "matched")) return "pending";
+  return "matched";
+}
+function renderHero() {
+  if (editorialLoadFailed || !lastEditorial) return;
+  const data = lastEditorial;
+  const state = Object.hasOwn(editorialStates, data.status) ? data.status : "unknown";
+  const assessment = monitorAssessment(lastMonitor, monitorLoadFailed);
+  // A detection signal cannot establish a reversal. Preserve the verified historical result.
+  element("status").dataset.state = assessment === "matched" ? state : "unknown";
+  element("status-label").textContent = t(assessment === "matched" ? editorialStates[state] : assessment === "review" ? "REVIEW." : "UNKNOWN.");
+  const past = t("Last verified: {state} ({date} UTC).", {state:t(editorialStates[state]),date:formatDate(data.reviewedOn)});
+  const reason = {
+    pending:"Waiting for a complete automatic check.",
+    stale:"The automatic check is overdue.",
+    failure:"The monitoring feed is unavailable.",
+    unavailable:"Official sources are unavailable.",
+    review:"Official wording changed or needs review. A rollback has not been established."
+  }[assessment];
+  element("status-detail").textContent = assessment === "matched" ? t(data.summary) : t(reason) + " " + past + " " + t(data.summary);
+}
 function render(data) {
-  const states = { "not-reversed": "NO.", reversed: "YES.", partial: "PARTIAL.", unknown: "UNKNOWN." };
-  const state = Object.hasOwn(states, data.status) ? data.status : "unknown";
-  element("status").dataset.state = state;
-  element("status-label").textContent = t(states[state]);
-  element("status-detail").textContent = t(data.summary);
+  renderHero();
   element("reviewed").textContent = formatDate(data.reviewedOn) + " (UTC)";
   element("rollout").textContent = t(data.plusRollout);
   element("rollout-note").textContent = t(data.plusRolloutNote);
@@ -129,19 +159,21 @@ function renderMonitor(data) {
     element("monitor-explanation").textContent = t("The monitoring feed is ready; the first scheduled result has not been published.");
     return;
   }
-  const stale = Date.now() - checked > 2 * 60 * 60 * 1000;
+  const assessment = monitorAssessment(data, false);
+  const stale = assessment === "stale";
   const state = data.policy.state;
-  const good = state === "matched" && !stale;
-  const label = t(stale ? "Check stale" : state === "matched" ? "Wording present" : state === "review" ? "Review needed" : "Check unavailable");
+  const good = assessment === "matched";
+  const label = t(stale ? "Check stale" : assessment === "pending" ? "Awaiting check" : good ? "Wording present" : state === "review" ? "Review needed" : "Check unavailable");
   element("monitor-value").textContent = label;
   element("monitor-time").textContent = formatTimestamp(data.checkedAt);
-  element("monitor-hero").textContent = t("Automatic check: {state}", {state:label});
+  element("monitor-hero").textContent = t("Automatic check: {state} · {time}", {state:label,time:formatTimestamp(data.checkedAt)});
   element("monitor-hero").dataset.tone = good ? "good" : "warning";
   setTag("monitor-state", label, good ? "good" : "warning");
   element("monitor-explanation").textContent = t(stale
     ? "The latest published check is over two hours old. Do not treat it as a current result."
-    : state === "matched" ? "Expected shared-allowance and Instant-chat policy wording was found. The editorial status above remains a separate verification."
-    : "One or more source checks need attention. This does not establish a rollback; the main status is the last editorial review.");
+    : assessment === "pending" ? "Waiting for a complete automatic check."
+    : good ? "Expected policy wording was found and the watch sources show no newly detected relevant changes. This is not proof that every policy detail is unchanged."
+    : "One or more source checks need attention. A rollback has not been established.");
   const checks = element("source-checks");
   checks.replaceChildren();
   for (const source of data.policy.sources || []) {
@@ -149,8 +181,14 @@ function renderMonitor(data) {
     const body = makeElement("div", "");
     addLink(body, t(source.name), source.url, "source-link");
     const missing = Array.isArray(source.missing) ? source.missing : [];
-    body.append(makeElement("small", missing.length ? t("Missing: {items}", {items:missing.map(x => t(x)).join(", ")}) : t(source.state === "matched" ? "Expected wording found" : "Source could not be checked")));
-    const tag = makeElement("span", t(source.state === "matched" ? "Matched" : source.state === "review" ? "Review" : "Unavailable"), "tag");
+    const detail = source.state === "unavailable" ? t("Source could not be checked")
+      : missing.length ? t("Missing: {items}", {items:missing.map(x => t(x)).join(", ")})
+      : source.reason === "changed" ? t("Relevant wording changed; human review required")
+      : source.mode === "watch" ? t("Watched; no unreviewed change detected")
+      : t("Expected wording found");
+    body.append(makeElement("small", detail));
+    if (source.changedAt) body.append(makeElement("small", t("Change detected: {time}", {time:formatTimestamp(source.changedAt)})));
+    const tag = makeElement("span", t(source.state === "matched" ? source.mode === "watch" ? "Watched" : "Matched" : source.state === "review" ? "Review" : "Unavailable"), "tag");
     tag.dataset.tone = source.state === "matched" ? "good" : "warning";
     item.append(body, tag);
     checks.append(item);
@@ -177,19 +215,21 @@ function renderMonitor(data) {
     list.append(row);
   }
 }
-let lastMonitor = null;
 function renderMonitorFailure() {
   if (lastMonitor && lastMonitor.checkedAt) renderMonitor(lastMonitor);
   element("monitor-value").textContent = t("Feed unavailable");
   if (!lastMonitor || !lastMonitor.checkedAt) {
     element("monitor-time").textContent = t("See GitHub Actions for run status.");
   }
-  element("monitor-explanation").textContent = t("The monitoring feed could not be loaded. The last editorial review is still shown above.");
+  element("monitor-explanation").textContent = t("The monitoring feed could not be loaded. Any source results still displayed are cached.");
   element("monitor-hero").textContent = t("Automatic feed unavailable");
   element("monitor-hero").dataset.tone = "warning";
   setTag("monitor-state", t("Feed unavailable"), "warning");
 }
 async function loadMonitor() {
+  if (monitorInFlight) return;
+  monitorInFlight = true;
+  element("refresh-monitor").disabled = true;
   try {
     const response = await fetch(MONITOR_URL, { cache: "no-cache", credentials: "omit", referrerPolicy: "no-referrer", signal: AbortSignal.timeout(15000) });
     if (!response.ok) throw new Error("HTTP " + response.status);
@@ -201,6 +241,10 @@ async function loadMonitor() {
     console.warn("Monitor feed unavailable:", error);
     monitorLoadFailed = true;
     renderMonitorFailure();
+  } finally {
+    monitorInFlight = false;
+    element("refresh-monitor").disabled = false;
+    renderHero();
   }
 }
 function renderEditorialFailure() {
@@ -215,8 +259,8 @@ async function load() {
     const response = await fetch("./data/status.json", { cache: "no-cache" });
     if (!response.ok) throw new Error("HTTP " + response.status);
     lastEditorial = await response.json();
-    render(lastEditorial);
     editorialLoadFailed = false;
+    render(lastEditorial);
   } catch (error) {
     console.error("Could not load tracker data:", error);
     editorialLoadFailed = true;
@@ -228,6 +272,7 @@ document.addEventListener("tracker:languagechange", () => {
   else if (lastEditorial) render(lastEditorial);
   if (monitorLoadFailed) renderMonitorFailure();
   else if (lastMonitor) renderMonitor(lastMonitor);
+  renderHero();
   if (shareMessage) element("share-feedback").textContent = t(shareMessage);
 });
 element("share").addEventListener("click", async () => {
@@ -243,7 +288,17 @@ element("share").addEventListener("click", async () => {
     element("share-feedback").textContent = t(shareMessage);
   }
 });
+element("refresh-monitor").addEventListener("click", loadMonitor);
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden) loadMonitor();
+});
 load();
 loadMonitor();
 setInterval(loadMonitor, MONITOR_INTERVAL);
 setInterval(updateElapsed, 1000);
+// Re-evaluate freshness even when network requests fail or timers resume after sleep.
+setInterval(() => {
+  if (monitorLoadFailed) renderMonitorFailure();
+  else if (lastMonitor) renderMonitor(lastMonitor);
+  renderHero();
+}, 60000);

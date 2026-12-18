@@ -4,6 +4,134 @@
 // newly edited editorial content falls back to English until translated.
 const TrackerI18n = (() => {
   const translations = {
+  "REVIEW.": {
+    "ko": "검토 필요",
+    "ja": "確認が必要"
+  },
+  "Last verified: {state} ({date} UTC).": {
+    "ko": "마지막 검토 결과: {state} ({date} UTC).",
+    "ja": "最終確認結果：{state}（{date} UTC）。"
+  },
+  "Waiting for a complete automatic check.": {
+    "ko": "전체 자동 검사 결과를 기다리고 있습니다.",
+    "ja": "すべての自動チェック結果を待っています。"
+  },
+  "The automatic check is overdue.": {
+    "ko": "자동 검사 결과가 오래되었습니다.",
+    "ja": "自動チェック結果が古くなっています。"
+  },
+  "The monitoring feed is unavailable.": {
+    "ko": "모니터링 데이터를 불러올 수 없습니다.",
+    "ja": "監視データを取得できません。"
+  },
+  "Official sources are unavailable.": {
+    "ko": "공식 자료를 확인할 수 없습니다.",
+    "ja": "公式情報を確認できません。"
+  },
+  "Official wording changed or needs review. A rollback has not been established.": {
+    "ko": "공식 문구가 변경되었거나 검토가 필요합니다. 철회는 확인되지 않았습니다.",
+    "ja": "公式の文言が変更されたか、確認が必要です。撤回は確認されていません。"
+  },
+  "Automatic check: {state} · {time}": {
+    "ko": "자동 검사: {state} · {time}",
+    "ja": "自動チェック：{state} · {time}"
+  },
+  "Expected policy wording was found and the watch sources show no newly detected relevant changes. This is not proof that every policy detail is unchanged.": {
+    "ko": "예상 정책 문구가 확인되었으며 감시 자료에서 새 관련 변경이 감지되지 않았습니다. 모든 정책 세부 사항이 그대로임을 증명하지는 않습니다.",
+    "ja": "想定されるポリシー文言が見つかり、監視対象に新しい関連変更は検出されませんでした。すべての詳細が不変であることを証明するものではありません。"
+  },
+  "One or more source checks need attention. A rollback has not been established.": {
+    "ko": "일부 자료의 검토가 필요합니다. 철회는 확인되지 않았습니다.",
+    "ja": "一部の情報源の確認が必要です。撤回は確認されていません。"
+  },
+  "Relevant wording changed; human review required": {
+    "ko": "관련 문구 변경 감지 · 직접 검토 필요",
+    "ja": "関連文言の変更を検出・人による確認が必要"
+  },
+  "Watched; no unreviewed change detected": {
+    "ko": "감시 중 · 미검토 변경 없음",
+    "ja": "監視中・未確認の変更なし"
+  },
+  "Change detected: {time}": {
+    "ko": "변경 감지: {time}",
+    "ja": "変更検出：{time}"
+  },
+  "Watched": {
+    "ko": "감시 중",
+    "ja": "監視中"
+  },
+  "Official release notes": {
+    "ko": "공식 릴리스 노트",
+    "ja": "公式リリースノート"
+  },
+  "Chat and Work announcement": {
+    "ko": "Chat 및 Work 통합 발표",
+    "ja": "ChatとWorkの統合発表"
+  },
+  "page title": {
+    "ko": "페이지 제목",
+    "ja": "ページタイトル"
+  },
+  "The monitoring feed could not be loaded. Any source results still displayed are cached.": {
+    "ko": "모니터링 데이터를 불러올 수 없습니다. 표시되는 검사 결과는 이전에 저장된 내용입니다.",
+    "ja": "監視データを取得できません。表示中の確認結果は以前のキャッシュです。"
+  },
+  "Checks are scheduled every 15 minutes, but GitHub may delay runs. The site refreshes the published feed every five minutes. Changes require human review.": {
+    "ko": "15분마다 검사가 예약되지만 GitHub 실행이 지연될 수 있습니다. 사이트는 게시된 데이터를 5분마다 새로고침합니다. 변경 사항은 직접 검토해야 합니다.",
+    "ja": "チェックは15分ごとに予定されますが、GitHub側で遅延する場合があります。サイトは公開データを5分ごとに更新します。変更には人による確認が必要です。"
+  },
+  "Refresh monitoring feed": {
+    "ko": "모니터링 새로고침",
+    "ja": "監視データを更新"
+  },
+  "Plus user reports reaching a limit two hours into work": {
+    "ko": "Plus 사용자가 업무 시작 2시간 만에 한도 도달 보고",
+    "ja": "Plus利用者が仕事開始から2時間で上限到達を報告"
+  },
+  "A longtime subscriber describes a much shorter working window and is considering other services.": {
+    "ko": "오랫동안 구독한 사용자가 작업 가능 시간이 크게 줄어 다른 서비스를 고민한다고 밝혔습니다.",
+    "ja": "長期利用者が作業可能時間の大幅な短縮を報告し、他サービスを検討しています。"
+  },
+  "Pro subscriber reports rapid weekly depletion": {
+    "ko": "Pro 구독자가 빠른 주간 한도 소진 보고",
+    "ja": "Pro利用者が週間上限の急速な消費を報告"
+  },
+  "A $200 plan subscriber reports exhausting their allowance within two to three days despite adjusting model choices.": {
+    "ko": "월 200달러 요금제 구독자가 모델을 조절해도 2~3일 안에 한도가 소진된다고 보고했습니다.",
+    "ja": "月額200ドルの利用者がモデルを調整しても2〜3日で上限に達すると報告しました。"
+  },
+  "User tracks consumption across tasks": {
+    "ko": "사용자가 작업별 사용량 차감 기록",
+    "ja": "利用者がタスク別の消費量を記録"
+  },
+  "A subscriber records usage dashboard readings for individual tasks and questions the value of the unified allowance.": {
+    "ko": "구독자가 작업별 사용량 표시를 기록하고 통합 한도의 실질적인 가치를 문제 삼았습니다.",
+    "ja": "利用者が個別タスクの使用量表示を記録し、統合上限の価値に疑問を呈しています。"
+  },
+  "Different experiences": {
+    "ko": "서로 다른 체감",
+    "ja": "異なる利用体験"
+  },
+  "Some Pro users report fewer problems": {
+    "ko": "일부 Pro 사용자는 문제가 덜하다고 보고",
+    "ja": "一部のPro利用者は問題が少ないと報告"
+  },
+  "In the discussion, another subscriber using the $100 plan reports having 95% remaining two days into the week. Experiences vary by task and model.": {
+    "ko": "같은 토론에서 월 100달러 요금제 사용자는 주간 한도 시작 이틀 후 95%가 남았다고 보고했습니다. 작업과 모델에 따라 체감이 다릅니다.",
+    "ja": "同じ議論で月額100ドルの利用者は週の開始から2日後に95%が残っていると報告しました。タスクやモデルで体感は異なります。"
+  },
+  "Recent discussions remain largely critical, with Plus and Pro subscribers reporting disrupted workflows and rapid depletion. Some users report different experiences. These are individual reports, not measured population sentiment.": {
+    "ko": "최근 토론에서 Plus와 Pro 구독자들이 작업 중단과 빠른 한도 소진을 보고하는 등 비판적인 반응이 많습니다. 다른 경험을 보고한 사용자도 있습니다. 전체 이용자의 민심을 측정한 통계는 아닙니다.",
+    "ja": "最近の議論ではPlus・Pro利用者から作業の中断や急速な消費など批判的な報告が目立ちます。異なる体験も報告されています。全利用者の意見を測った統計ではありません。"
+  },
+  "Latest official review: shared allowance remains published": {
+    "ko": "최신 공식 검토: 통합 한도 정책 유지",
+    "ja": "最新の公式確認：統合上限ポリシーを継続掲載"
+  },
+  "The official shared-usage article and usage guidance still describe a combined allowance, and the release notes do not announce a reversal.": {
+    "ko": "공식 통합 사용량 문서와 사용 가이드는 계속 통합 한도를 설명하며, 릴리스 노트에서 철회 발표는 확인되지 않았습니다.",
+    "ja": "公式の利用上限記事と利用ガイドは引き続き統合上限を説明し、リリースノートに撤回の発表は確認されていません。"
+  },
   "Primary": {
     "ko": "주 메뉴",
     "ja": "メインナビゲーション"

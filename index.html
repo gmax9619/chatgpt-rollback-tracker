@@ -9,8 +9,8 @@
   <meta name="theme-color" content="#121416">
   <title>ChatGPT Rollback Tracker</title>
   <link rel="stylesheet" href="./style.css?v=5">
-  <script src="./i18n.js?v=1" defer></script>
-  <script src="./script.js?v=4" defer></script>
+  <script src="./i18n.js?v=2" defer></script>
+  <script src="./script.js?v=5" defer></script>
   <script src="./wish.js?v=3" defer></script>
 </head>
 <body>
@@ -93,7 +93,8 @@
         <div class="panel-head"><h3 data-i18n="Official source checks">Official source checks</h3><span id="monitor-state" class="tag" data-i18n="Pending">Pending</span></div>
         <p id="monitor-explanation" class="muted" data-i18n="Checking the published monitoring feed…">Checking the published monitoring feed…</p>
         <div id="source-checks" class="check-list"></div>
-        <p class="muted fine-print" data-i18n="Checks run approximately every 30 minutes. Expected wording is a signal, not proof that every policy detail is unchanged. A changed or unavailable source requires human review.">Checks run approximately every 30 minutes. Expected wording is a signal, not proof that every policy detail is unchanged. A changed or unavailable source requires human review.</p>
+        <p class="muted fine-print" data-i18n="Checks are scheduled every 15 minutes, but GitHub may delay runs. The site refreshes the published feed every five minutes. Changes require human review.">Checks are scheduled every 15 minutes, but GitHub may delay runs. The site refreshes the published feed every five minutes. Changes require human review.</p>
+        <button type="button" id="refresh-monitor" class="small-button" data-i18n="Refresh monitoring feed">Refresh monitoring feed</button>
         <a href="https://github.com/gmax9619/chatgpt-rollback-tracker/actions/workflows/check-policy.yml" class="source-link" data-i18n="View monitoring runs ↗">View monitoring runs ↗</a>
       </div>
     </section>
