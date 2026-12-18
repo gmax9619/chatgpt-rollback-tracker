@@ -4,6 +4,14 @@
 // newly edited editorial content falls back to English until translated.
 const TrackerI18n = (() => {
   const translations = {
+  "Automatic check delayed.": {
+    "ko": "자동 검사 지연 중.",
+    "ja": "自動チェックが遅れています。"
+  },
+  "Some official source checks are incomplete.": {
+    "ko": "일부 공식 자료의 검사가 완료되지 않았습니다.",
+    "ja": "一部の公式情報のチェックが完了していません。"
+  },
   "REVIEW.": {
     "ko": "검토 필요",
     "ja": "確認が必要"

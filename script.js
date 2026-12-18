@@ -56,23 +56,40 @@ function monitorAssessment(data, failed, now = Date.now()) {
   if (sources.length < 4 || sources.some(source => !source.fingerprint || source.state !== "matched")) return "pending";
   return "matched";
 }
+function hasPolicyReview(data, now = Date.now()) {
+  const checked = Date.parse(data?.checkedAt);
+  return data?.schema === 1 && Number.isFinite(checked) &&
+    checked <= now + 5 * 60 * 1000 &&
+    Array.isArray(data.policy?.sources) &&
+    data.policy.sources.some(source => source.state === "review");
+}
 function renderHero() {
   if (editorialLoadFailed || !lastEditorial) return;
   const data = lastEditorial;
   const state = Object.hasOwn(editorialStates, data.status) ? data.status : "unknown";
   const assessment = monitorAssessment(lastMonitor, monitorLoadFailed);
-  // A detection signal cannot establish a reversal. Preserve the verified historical result.
-  element("status").dataset.state = assessment === "matched" ? state : "unknown";
-  element("status-label").textContent = t(assessment === "matched" ? editorialStates[state] : assessment === "review" ? "REVIEW." : "UNKNOWN.");
-  const past = t("Last verified: {state} ({date} UTC).", {state:t(editorialStates[state]),date:formatDate(data.reviewedOn)});
+  // Keep the editorial result visible when monitoring is delayed or unavailable.
+  // An actual policy-change signal still requires review, even in a cached snapshot.
+  const needsReview = hasPolicyReview(lastMonitor);
+  element("status").dataset.state = needsReview ? "unknown" : state;
+  element("status-label").textContent = t(needsReview ? "REVIEW." : editorialStates[state]);
+  element("status-detail").textContent = t(data.summary);
+  const notice = element("status-freshness");
+  notice.hidden = assessment === "matched" && !needsReview;
   const reason = {
     pending:"Waiting for a complete automatic check.",
-    stale:"The automatic check is overdue.",
+    stale:"Automatic check delayed.",
     failure:"The monitoring feed is unavailable.",
     unavailable:"Official sources are unavailable.",
-    review:"Official wording changed or needs review. A rollback has not been established."
+    review:needsReview ? "" : "Some official source checks are incomplete."
   }[assessment];
-  element("status-detail").textContent = assessment === "matched" ? t(data.summary) : t(reason) + " " + past + " " + t(data.summary);
+  const past = t("Last verified: {state} ({date} UTC).", {state:t(editorialStates[state]),date:formatDate(data.reviewedOn)});
+  const parts = [
+    needsReview ? t("Official wording changed or needs review. A rollback has not been established.") : "",
+    reason ? t(reason) : "",
+    past
+  ];
+  notice.textContent = notice.hidden ? "" : parts.filter(Boolean).join(" ");
 }
 function render(data) {
   renderHero();
@@ -161,9 +178,8 @@ function renderMonitor(data) {
   }
   const assessment = monitorAssessment(data, false);
   const stale = assessment === "stale";
-  const state = data.policy.state;
   const good = assessment === "matched";
-  const label = t(stale ? "Check stale" : assessment === "pending" ? "Awaiting check" : good ? "Wording present" : state === "review" ? "Review needed" : "Check unavailable");
+  const label = t(stale ? "Check stale" : assessment === "pending" ? "Awaiting check" : good ? "Wording present" : hasPolicyReview(data) ? "Review needed" : "Check unavailable");
   element("monitor-value").textContent = label;
   element("monitor-time").textContent = formatTimestamp(data.checkedAt);
   element("monitor-hero").textContent = t("Automatic check: {state} · {time}", {state:label,time:formatTimestamp(data.checkedAt)});
@@ -248,6 +264,8 @@ async function loadMonitor() {
   }
 }
 function renderEditorialFailure() {
+  element("status-freshness").hidden = true;
+  element("status-freshness").textContent = "";
   element("status-label").textContent = t("UNKNOWN.");
   element("status").dataset.state = "unknown";
   element("status-detail").textContent = t("Tracker data could not be loaded. Please check the official usage policy directly.");

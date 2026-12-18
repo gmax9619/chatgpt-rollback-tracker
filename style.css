@@ -35,6 +35,9 @@ h1 { margin: 34px 0 22px; max-width: 720px; font-size: clamp(24px, 4.3vw, 48px);
 .status[data-state="not-reversed"] { color: var(--red); }
 .status[data-state="reversed"] { color: var(--green); }
 .status-dot { flex: 0 0 auto; width: clamp(12px, 2vw, 22px); height: clamp(12px, 2vw, 22px); border-radius: 50%; background: currentColor; }
+.hero-warning { margin: 14px 0 0; color: var(--amber); font-size: 13px; line-height: 1.55; }
+.hero-warning[hidden] { display: none; }
+.hero-warning:not([hidden]) + .hero-description { margin-top: 16px; }
 .hero-description { margin: 28px 0 22px; max-width: 730px; color: #d2d5d5; font-size: 17px; }
 .status-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 18px; }
 .status-meta strong { font-weight: 600; color: var(--text); }
