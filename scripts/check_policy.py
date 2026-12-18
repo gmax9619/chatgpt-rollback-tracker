@@ -110,7 +110,7 @@ def read_url(url, headers=None):
         return body.decode("utf-8", "replace")
 
 
-def policy_check(now, previous=None, reviewed_at=""):
+def policy_check(now, previous=None, reviewed_at="", editorial_status="not-reversed"):
     sources = []
     previous_by_url = {item["url"]: item for item in (previous or {}).get("sources", [])}
     timestamp = now.isoformat(timespec="seconds").replace("+00:00", "Z")
@@ -128,7 +128,13 @@ def policy_check(now, previous=None, reviewed_at=""):
             content = parser.text()
             if len(content) < 200:
                 raise ValueError("Insufficient page text")
-            entry["missing"] = [label for label, pattern in patterns.items()
+            # Once a reversal/partial reversal is editorially verified, the old
+            # shared-policy wording is no longer a required assertion.
+            watched_only = name in WATCH_NAMES or editorial_status in ("reversed", "partial")
+            entry["mode"] = "watch" if watched_only else "check"
+            required = {label: pattern for label, pattern in patterns.items()
+                        if editorial_status not in ("reversed", "partial") or label == "page title"}
+            entry["missing"] = [label for label, pattern in required.items()
                                 if not re.search(pattern, content)]
             current = fingerprint(parser.blocks())
             if old.get("fingerprint") and old["fingerprint"] != current:
@@ -141,7 +147,7 @@ def policy_check(now, previous=None, reviewed_at=""):
             elif entry.get("changedAt"):
                 entry.update(state="review", reason="changed")
             else:
-                entry.update(state="matched", reason="watched" if name in WATCH_NAMES else "matched")
+                entry.update(state="matched", reason="watched" if watched_only else "matched")
         except Exception as exc:
             print(f"Source unavailable: {name}: {type(exc).__name__}")
         sources.append(entry)
@@ -190,7 +196,7 @@ def main():
     feed = {
         "schema": 1,
         "checkedAt": now.isoformat(timespec="seconds").replace("+00:00", "Z"),
-        "policy": policy_check(now, previous.get("policy"), editorial.get("reviewedAt", "")),
+        "policy": policy_check(now, previous.get("policy"), editorial.get("reviewedAt", ""), editorial.get("status", "unknown")),
         "community": community_check(now),
     }
     output.parent.mkdir(parents=True, exist_ok=True)

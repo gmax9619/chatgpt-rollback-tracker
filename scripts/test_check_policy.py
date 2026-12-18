@@ -20,14 +20,14 @@ def html(content):
 
 
 class MonitorTests(unittest.TestCase):
-    def check(self, pages, at=NOW, previous=None, reviewed=""):
+    def check(self, pages, at=NOW, previous=None, reviewed="", editorial="not-reversed"):
         def read(url):
             content = pages[URLS.index(url)]
             if content is None:
                 raise OSError("offline")
             return html(content)
         with patch("check_policy.read_url", side_effect=read):
-            return policy_check(at, previous, reviewed)
+            return policy_check(at, previous, reviewed, editorial)
 
     def test_first_baseline_and_unchanged(self):
         first = self.check(PAGES)
@@ -53,6 +53,17 @@ class MonitorTests(unittest.TestCase):
         result = self.check(changed)
         self.assertEqual(result["state"], "review")
         self.assertIn("shared allowance", result["sources"][0]["missing"])
+
+    def test_confirmed_reversal_can_be_displayed(self):
+        changed = PAGES.copy()
+        changed[0] = "Plus, Pro and Business have separate allowances."
+        first = self.check(PAGES)
+        second = self.check(changed, NOW + timedelta(minutes=15), first)
+        self.assertEqual(second["state"], "review")
+        result = self.check(changed, NOW + timedelta(minutes=30), second,
+                            "2026-12-18T12:20:00Z", "reversed")
+        self.assertEqual(result["state"], "matched")
+        self.assertEqual(result["sources"][0]["mode"], "watch")
 
     def test_outage_retains_baseline(self):
         first = self.check(PAGES)

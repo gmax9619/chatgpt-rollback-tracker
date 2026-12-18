@@ -172,7 +172,7 @@ function renderMonitor(data) {
   element("monitor-explanation").textContent = t(stale
     ? "The latest published check is over two hours old. Do not treat it as a current result."
     : assessment === "pending" ? "Waiting for a complete automatic check."
-    : good ? "Expected policy wording was found and the watch sources show no newly detected relevant changes. This is not proof that every policy detail is unchanged."
+    : good ? "Monitored sources passed the configured checks, with no unreviewed relevant text changes detected. This is not proof that every policy detail is unchanged."
     : "One or more source checks need attention. A rollback has not been established.");
   const checks = element("source-checks");
   checks.replaceChildren();

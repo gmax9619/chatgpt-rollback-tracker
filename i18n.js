@@ -36,9 +36,9 @@ const TrackerI18n = (() => {
     "ko": "자동 검사: {state} · {time}",
     "ja": "自動チェック：{state} · {time}"
   },
-  "Expected policy wording was found and the watch sources show no newly detected relevant changes. This is not proof that every policy detail is unchanged.": {
-    "ko": "예상 정책 문구가 확인되었으며 감시 자료에서 새 관련 변경이 감지되지 않았습니다. 모든 정책 세부 사항이 그대로임을 증명하지는 않습니다.",
-    "ja": "想定されるポリシー文言が見つかり、監視対象に新しい関連変更は検出されませんでした。すべての詳細が不変であることを証明するものではありません。"
+  "Monitored sources passed the configured checks, with no unreviewed relevant text changes detected. This is not proof that every policy detail is unchanged.": {
+    "ko": "감시 자료가 설정된 검사를 통과했으며 미검토 관련 문구 변경은 감지되지 않았습니다. 모든 정책 세부 사항이 그대로임을 증명하지는 않습니다.",
+    "ja": "監視対象が設定されたチェックを通過し、未確認の関連文言変更は検出されませんでした。すべての詳細が不変であることを証明するものではありません。"
   },
   "One or more source checks need attention. A rollback has not been established.": {
     "ko": "일부 자료의 검토가 필요합니다. 철회는 확인되지 않았습니다.",
