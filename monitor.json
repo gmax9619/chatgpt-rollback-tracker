@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-17T23:52:46Z",
+  "checkedAt": "2026-12-18T05:11:48Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -23,6 +23,22 @@
     "since": "2026-12-14",
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-14+%22shared+usage%22&type=issues",
     "issues": [
+      {
+        "number": 68996,
+        "title": "Shared ChatGPT and Codex Usage Limits: The Astonishing Degradation of Plus into a Glorified Demo Trial",
+        "url": "https://github.com/openai/codex/issues/68996",
+        "createdAt": "2026-12-18T00:33:45Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 68994,
+        "title": "20% of My Five-Hour Usage Allowance Gone Before the Actual Work Even Began",
+        "url": "https://github.com/openai/codex/issues/68994",
+        "createdAt": "2026-12-18T00:27:23Z",
+        "state": "open",
+        "comments": 1
+      },
       {
         "number": 68985,
         "title": "[Pro 10× vs Pro 20×] Codex usage meter depletes much faster on one account under comparable work",
@@ -70,25 +86,9 @@
         "createdAt": "2026-12-17T13:51:18Z",
         "state": "open",
         "comments": 0
-      },
-      {
-        "number": 68839,
-        "title": "Abnormally rapid shared quota depletion on ChatGPT Plus – GPT-6.3 Astra Medium and 45.6% unknown usage attribution",
-        "url": "https://github.com/openai/codex/issues/68839",
-        "createdAt": "2026-12-17T13:00:54Z",
-        "state": "open",
-        "comments": 3
-      },
-      {
-        "number": 68770,
-        "title": "ChatGPT Plus subscription severely downgraded by shared usage limits – restore separate ChatGPT and Codex allowances",
-        "url": "https://github.com/openai/codex/issues/68770",
-        "createdAt": "2026-12-17T07:10:59Z",
-        "state": "open",
-        "comments": 2
       }
     ],
-    "total": 44,
+    "total": 47,
     "incomplete": false
   }
 }
