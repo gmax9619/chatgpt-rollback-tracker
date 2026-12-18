@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-18T11:20:02Z",
+  "checkedAt": "2026-12-18T15:54:33Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -8,13 +8,37 @@
         "name": "Shared usage policy",
         "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
         "state": "matched",
-        "missing": []
+        "missing": [],
+        "mode": "check",
+        "reason": "matched",
+        "fingerprint": "91957ff8d841c5511631d5db9663977197e62d22da415c73210315e96a507923"
       },
       {
         "name": "Usage guidance",
         "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-chatgpt-and-codex",
         "state": "matched",
-        "missing": []
+        "missing": [],
+        "mode": "check",
+        "reason": "matched",
+        "fingerprint": "ca5dea29d54c67c6f6c04e7d7bf821d0c59563ace4f68a3626f4e98600a185a1"
+      },
+      {
+        "name": "Official release notes",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "state": "matched",
+        "missing": [],
+        "mode": "watch",
+        "reason": "watched",
+        "fingerprint": "d22eef3b01b0ce41ae33cb2a83488b33de12f8c7e83245c87b9297b3ec9a0d60"
+      },
+      {
+        "name": "Chat and Work announcement",
+        "url": "https://learn.chatgpt.com/docs/whats-new/chat-and-work",
+        "state": "matched",
+        "missing": [],
+        "mode": "watch",
+        "reason": "watched",
+        "fingerprint": "940bb62a086cc4234febb31a329d04d578524a956416e8c70f66da952f104ad3"
       }
     ]
   },
@@ -30,6 +54,22 @@
         "createdAt": "2026-12-18T09:02:00Z",
         "state": "open",
         "comments": 1
+      },
+      {
+        "number": 69052,
+        "title": "Projects Reasoning level stuck on instant. Only model Astra six point two",
+        "url": "https://github.com/openai/codex/issues/69052",
+        "createdAt": "2026-12-18T05:23:23Z",
+        "state": "open",
+        "comments": 3
+      },
+      {
+        "number": 69020,
+        "title": "Weekly usage limit suddenly dropped from 80% to 0% without activity, while 5-hour allowance is at 100%",
+        "url": "https://github.com/openai/codex/issues/69020",
+        "createdAt": "2026-12-18T02:23:45Z",
+        "state": "open",
+        "comments": 4
       },
       {
         "number": 68996,
@@ -70,25 +110,9 @@
         "createdAt": "2026-12-17T20:47:31Z",
         "state": "open",
         "comments": 2
-      },
-      {
-        "number": 68889,
-        "title": "ChatGPT has become significantly worse after the Chat and Work unification",
-        "url": "https://github.com/openai/codex/issues/68889",
-        "createdAt": "2026-12-17T16:31:08Z",
-        "state": "open",
-        "comments": 1
-      },
-      {
-        "number": 68863,
-        "title": "Shared ChatGPT/Codex allowances need enforceable compute budgets and cost-aware agent delegation",
-        "url": "https://github.com/openai/codex/issues/68863",
-        "createdAt": "2026-12-17T14:27:00Z",
-        "state": "open",
-        "comments": 1
       }
     ],
-    "total": 48,
+    "total": 50,
     "incomplete": false
   }
 }
