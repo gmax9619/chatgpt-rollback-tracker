@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-18T15:55:53Z",
+  "checkedAt": "2026-12-18T20:28:40Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -48,6 +48,54 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-14+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 69208,
+        "title": "I am extremely dissatisfied with the recent changes to ChatGPT",
+        "url": "https://github.com/openai/codex/issues/69208",
+        "createdAt": "2026-12-18T18:36:06Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 69191,
+        "title": "Codex Project Memory and Continuity Failure Causes Redundant Work and Excessive Credit Consumption",
+        "url": "https://github.com/openai/codex/issues/69191",
+        "createdAt": "2026-12-18T17:27:03Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 69189,
+        "title": "Plus shared usage: unexplained Unknown deductions, incomplete analytics and repeated sign-outs (Dec 16–18)",
+        "url": "https://github.com/openai/codex/issues/69189",
+        "createdAt": "2026-12-18T17:20:31Z",
+        "state": "open",
+        "comments": 2
+      },
+      {
+        "number": 69180,
+        "title": "[BUG] ChatGPT Plus - 5-hour quota depleted in less than 10 minutes with no reported usage - Codex CLI v0.172.0",
+        "url": "https://github.com/openai/codex/issues/69180",
+        "createdAt": "2026-12-18T16:54:10Z",
+        "state": "open",
+        "comments": 2
+      },
+      {
+        "number": 69154,
+        "title": "Scheduled Task Reduced 5-hour token quota from 100% to 70%. Zero Tokens used.",
+        "url": "https://github.com/openai/codex/issues/69154",
+        "createdAt": "2026-12-18T14:21:21Z",
+        "state": "open",
+        "comments": 2
+      },
+      {
+        "number": 69101,
+        "title": "[ChatGPT Projects] Higher reasoning levels locked on desktop and web but available on iOS",
+        "url": "https://github.com/openai/codex/issues/69101",
+        "createdAt": "2026-12-18T09:14:16Z",
+        "state": "open",
+        "comments": 2
+      },
+      {
         "number": 69096,
         "title": "[Windows][Plus] Weekly resets_at rolled backwards by 8h46m to pre-reset window & jumped 58% -> 100% with 0 usage during unified pool switch-over",
         "url": "https://github.com/openai/codex/issues/69096",
@@ -61,58 +109,10 @@
         "url": "https://github.com/openai/codex/issues/69052",
         "createdAt": "2026-12-18T05:23:23Z",
         "state": "open",
-        "comments": 3
-      },
-      {
-        "number": 69020,
-        "title": "Weekly usage limit suddenly dropped from 80% to 0% without activity, while 5-hour allowance is at 100%",
-        "url": "https://github.com/openai/codex/issues/69020",
-        "createdAt": "2026-12-18T02:23:45Z",
-        "state": "open",
         "comments": 4
-      },
-      {
-        "number": 68996,
-        "title": "Shared ChatGPT and Codex Usage Limits: The Astonishing Degradation of Plus into a Glorified Demo Trial",
-        "url": "https://github.com/openai/codex/issues/68996",
-        "createdAt": "2026-12-18T00:33:45Z",
-        "state": "open",
-        "comments": 1
-      },
-      {
-        "number": 68994,
-        "title": "20% of My Five-Hour Usage Allowance Gone Before the Actual Work Even Began",
-        "url": "https://github.com/openai/codex/issues/68994",
-        "createdAt": "2026-12-18T00:27:23Z",
-        "state": "open",
-        "comments": 1
-      },
-      {
-        "number": 68985,
-        "title": "[Pro 10× vs Pro 20×] Codex usage meter depletes much faster on one account under comparable work",
-        "url": "https://github.com/openai/codex/issues/68985",
-        "createdAt": "2026-12-17T23:50:19Z",
-        "state": "open",
-        "comments": 0
-      },
-      {
-        "number": 68973,
-        "title": "[Critical][ChatGPT Plus] Usage exhaustion locks existing conversations and disables unlimited Instant mode",
-        "url": "https://github.com/openai/codex/issues/68973",
-        "createdAt": "2026-12-17T23:16:16Z",
-        "state": "open",
-        "comments": 2
-      },
-      {
-        "number": 68945,
-        "title": "Abnormal quota depletion after unexpected reset – GPT-6.2 Sol Medium / Plus",
-        "url": "https://github.com/openai/codex/issues/68945",
-        "createdAt": "2026-12-17T20:47:31Z",
-        "state": "open",
-        "comments": 2
       }
     ],
-    "total": 50,
+    "total": 57,
     "incomplete": false
   }
 }
