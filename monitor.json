@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-19T19:22:02Z",
+  "checkedAt": "2026-12-19T22:25:37Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -48,6 +48,22 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-14+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 69469,
+        "title": "Show Skydive’s contribution to weekly allowance usage with measured sub‑1% precision",
+        "url": "https://github.com/openai/codex/issues/69469",
+        "createdAt": "2026-12-19T20:40:00Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 69466,
+        "title": "[Codex App][Windows] Astra 6.3 recorded 6,202 model calls across 35 turns in one tool-heavy session",
+        "url": "https://github.com/openai/codex/issues/69466",
+        "createdAt": "2026-12-19T20:15:49Z",
+        "state": "open",
+        "comments": 3
+      },
+      {
         "number": 69458,
         "title": "Sudden increase in Codex Plus 5-hour usage consumption since December 19, 2026, under comparable model and reasoning settings",
         "url": "https://github.com/openai/codex/issues/69458",
@@ -94,25 +110,9 @@
         "createdAt": "2026-12-19T16:01:01Z",
         "state": "open",
         "comments": 1
-      },
-      {
-        "number": 69368,
-        "title": "Abnormal consumption",
-        "url": "https://github.com/openai/codex/issues/69368",
-        "createdAt": "2026-12-19T10:29:59Z",
-        "state": "open",
-        "comments": 3
-      },
-      {
-        "number": 69357,
-        "title": "Restore Separate ChatGPT and Codex Usage Limits for Plus Subscribers",
-        "url": "https://github.com/openai/codex/issues/69357",
-        "createdAt": "2026-12-19T09:13:05Z",
-        "state": "open",
-        "comments": 2
       }
     ],
-    "total": 70,
+    "total": 72,
     "incomplete": false
   }
 }
