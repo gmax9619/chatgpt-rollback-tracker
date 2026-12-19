@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-19T15:37:38Z",
+  "checkedAt": "2026-12-19T19:22:02Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -48,12 +48,60 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-14+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 69458,
+        "title": "Sudden increase in Codex Plus 5-hour usage consumption since December 19, 2026, under comparable model and reasoning settings",
+        "url": "https://github.com/openai/codex/issues/69458",
+        "createdAt": "2026-12-19T18:51:10Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 69457,
+        "title": "[ChatGPT Plus][Web] Material service changes, uncontrolled model/reasoning switches, opaque quota use, loss of continuity and accessibility concerns — EU/Swiss legal assessment requested",
+        "url": "https://github.com/openai/codex/issues/69457",
+        "createdAt": "2026-12-19T18:50:50Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 69453,
+        "title": "Abnormal quota depletion after ChatGPT/Codex usage merge — Possible incorrect scaling factor",
+        "url": "https://github.com/openai/codex/issues/69453",
+        "createdAt": "2026-12-19T18:10:07Z",
+        "state": "open",
+        "comments": 2
+      },
+      {
+        "number": 69451,
+        "title": "[Pro 10× / $100] Daily weekly-allowance consumption appears to have tripled after ChatGPT/Codex usage merge",
+        "url": "https://github.com/openai/codex/issues/69451",
+        "createdAt": "2026-12-19T18:03:38Z",
+        "state": "open",
+        "comments": 2
+      },
+      {
+        "number": 69432,
+        "title": "[ChatGPT Android] Instant mode Send button intermittently disabled after shared usage exhaustion; switching conversations restores it",
+        "url": "https://github.com/openai/codex/issues/69432",
+        "createdAt": "2026-12-19T16:18:20Z",
+        "state": "open",
+        "comments": 2
+      },
+      {
+        "number": 69424,
+        "title": "Credit usage dropping without activity",
+        "url": "https://github.com/openai/codex/issues/69424",
+        "createdAt": "2026-12-19T16:01:01Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
         "number": 69368,
         "title": "Abnormal consumption",
         "url": "https://github.com/openai/codex/issues/69368",
         "createdAt": "2026-12-19T10:29:59Z",
         "state": "open",
-        "comments": 2
+        "comments": 3
       },
       {
         "number": 69357,
@@ -62,57 +110,9 @@
         "createdAt": "2026-12-19T09:13:05Z",
         "state": "open",
         "comments": 2
-      },
-      {
-        "number": 69347,
-        "title": "Shared ChatGPT and Codex usage limits feel like a significant downgrade for Pro $100 subscribers",
-        "url": "https://github.com/openai/codex/issues/69347",
-        "createdAt": "2026-12-19T08:14:59Z",
-        "state": "open",
-        "comments": 1
-      },
-      {
-        "number": 69323,
-        "title": "GPT-6.2 Sol in Codex desktop repeatedly times out while usage allowance decreases",
-        "url": "https://github.com/openai/codex/issues/69323",
-        "createdAt": "2026-12-19T05:56:45Z",
-        "state": "open",
-        "comments": 4
-      },
-      {
-        "number": 69284,
-        "title": "[Bug] Severe ChatGPT Plus allowance depletion and unexplained deductions following the Chat and Work merger",
-        "url": "https://github.com/openai/codex/issues/69284",
-        "createdAt": "2026-12-19T01:42:00Z",
-        "state": "open",
-        "comments": 2
-      },
-      {
-        "number": 69267,
-        "title": "[Plus][Windows][Codex Desktop] GPT-6.2 Sol quota depletion accelerated after December usage rollout — before/after local telemetry",
-        "url": "https://github.com/openai/codex/issues/69267",
-        "createdAt": "2026-12-18T23:46:07Z",
-        "state": "open",
-        "comments": 1
-      },
-      {
-        "number": 69208,
-        "title": "I am extremely dissatisfied with the recent changes to ChatGPT",
-        "url": "https://github.com/openai/codex/issues/69208",
-        "createdAt": "2026-12-18T18:36:06Z",
-        "state": "open",
-        "comments": 1
-      },
-      {
-        "number": 69191,
-        "title": "Codex Project Memory and Continuity Failure Causes Redundant Work and Excessive Credit Consumption",
-        "url": "https://github.com/openai/codex/issues/69191",
-        "createdAt": "2026-12-18T17:27:03Z",
-        "state": "open",
-        "comments": 2
       }
     ],
-    "total": 64,
+    "total": 70,
     "incomplete": false
   }
 }
