@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-19T04:58:32Z",
+  "checkedAt": "2026-12-19T10:41:10Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -48,6 +48,30 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-14+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 69357,
+        "title": "Restore Separate ChatGPT and Codex Usage Limits for Plus Subscribers",
+        "url": "https://github.com/openai/codex/issues/69357",
+        "createdAt": "2026-12-19T09:13:05Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 69347,
+        "title": "Shared ChatGPT and Codex usage limits feel like a significant downgrade for Pro $100 subscribers",
+        "url": "https://github.com/openai/codex/issues/69347",
+        "createdAt": "2026-12-19T08:14:59Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 69323,
+        "title": "GPT-6.2 Sol in Codex desktop repeatedly times out while usage allowance decreases",
+        "url": "https://github.com/openai/codex/issues/69323",
+        "createdAt": "2026-12-19T05:56:45Z",
+        "state": "open",
+        "comments": 4
+      },
+      {
         "number": 69267,
         "title": "[Plus][Windows][Codex Desktop] GPT-6.2 Sol quota depletion accelerated after December usage rollout — before/after local telemetry",
         "url": "https://github.com/openai/codex/issues/69267",
@@ -86,33 +110,9 @@
         "createdAt": "2026-12-18T16:54:10Z",
         "state": "open",
         "comments": 2
-      },
-      {
-        "number": 69154,
-        "title": "Scheduled Task Reduced 5-hour token quota from 100% to 70%. Zero Tokens used.",
-        "url": "https://github.com/openai/codex/issues/69154",
-        "createdAt": "2026-12-18T14:21:21Z",
-        "state": "open",
-        "comments": 2
-      },
-      {
-        "number": 69101,
-        "title": "[ChatGPT Projects] Higher reasoning levels locked on desktop and web but available on iOS",
-        "url": "https://github.com/openai/codex/issues/69101",
-        "createdAt": "2026-12-18T09:14:16Z",
-        "state": "open",
-        "comments": 2
-      },
-      {
-        "number": 69096,
-        "title": "[Windows][Plus] Weekly resets_at rolled backwards by 8h46m to pre-reset window & jumped 58% -> 100% with 0 usage during unified pool switch-over",
-        "url": "https://github.com/openai/codex/issues/69096",
-        "createdAt": "2026-12-18T09:02:00Z",
-        "state": "open",
-        "comments": 1
       }
     ],
-    "total": 58,
+    "total": 61,
     "incomplete": false
   }
 }
