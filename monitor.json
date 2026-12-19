@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-19T10:41:10Z",
+  "checkedAt": "2026-12-19T15:37:38Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -48,12 +48,20 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-14+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 69368,
+        "title": "Abnormal consumption",
+        "url": "https://github.com/openai/codex/issues/69368",
+        "createdAt": "2026-12-19T10:29:59Z",
+        "state": "open",
+        "comments": 2
+      },
+      {
         "number": 69357,
         "title": "Restore Separate ChatGPT and Codex Usage Limits for Plus Subscribers",
         "url": "https://github.com/openai/codex/issues/69357",
         "createdAt": "2026-12-19T09:13:05Z",
         "state": "open",
-        "comments": 1
+        "comments": 2
       },
       {
         "number": 69347,
@@ -70,6 +78,14 @@
         "createdAt": "2026-12-19T05:56:45Z",
         "state": "open",
         "comments": 4
+      },
+      {
+        "number": 69284,
+        "title": "[Bug] Severe ChatGPT Plus allowance depletion and unexplained deductions following the Chat and Work merger",
+        "url": "https://github.com/openai/codex/issues/69284",
+        "createdAt": "2026-12-19T01:42:00Z",
+        "state": "open",
+        "comments": 2
       },
       {
         "number": 69267,
@@ -94,25 +110,9 @@
         "createdAt": "2026-12-18T17:27:03Z",
         "state": "open",
         "comments": 2
-      },
-      {
-        "number": 69189,
-        "title": "Plus shared usage: unexplained Unknown deductions, incomplete analytics and repeated sign-outs (Dec 16–18)",
-        "url": "https://github.com/openai/codex/issues/69189",
-        "createdAt": "2026-12-18T17:20:31Z",
-        "state": "open",
-        "comments": 3
-      },
-      {
-        "number": 69180,
-        "title": "[BUG] ChatGPT Plus - 5-hour quota depleted in less than 10 minutes with no reported usage - Codex CLI v0.172.0",
-        "url": "https://github.com/openai/codex/issues/69180",
-        "createdAt": "2026-12-18T16:54:10Z",
-        "state": "open",
-        "comments": 2
       }
     ],
-    "total": 61,
+    "total": 64,
     "incomplete": false
   }
 }
