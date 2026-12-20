@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-20T17:51:33Z",
+  "checkedAt": "2026-12-20T20:58:09Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -47,6 +47,14 @@
     "since": "2026-12-14",
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-14+%22shared+usage%22&type=issues",
     "issues": [
+      {
+        "number": 69655,
+        "title": "[Business] Suspected incorrect quota depletion when using GPT-6.2 Sol Instant with native GitHub tools",
+        "url": "https://github.com/openai/codex/issues/69655",
+        "createdAt": "2026-12-20T18:12:36Z",
+        "state": "open",
+        "comments": 1
+      },
       {
         "number": 69538,
         "title": "Clarify whether image generation directly in a Dot chat counts toward shared ChatGPT/Codex usage",
@@ -102,17 +110,9 @@
         "createdAt": "2026-12-19T18:10:07Z",
         "state": "open",
         "comments": 2
-      },
-      {
-        "number": 69451,
-        "title": "[Pro 10× / $100] Daily weekly-allowance consumption appears to have tripled after ChatGPT/Codex usage merge",
-        "url": "https://github.com/openai/codex/issues/69451",
-        "createdAt": "2026-12-19T18:03:38Z",
-        "state": "open",
-        "comments": 2
       }
     ],
-    "total": 75,
+    "total": 76,
     "incomplete": false
   }
 }
