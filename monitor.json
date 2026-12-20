@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-20T07:03:18Z",
+  "checkedAt": "2026-12-20T13:13:17Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -56,6 +56,14 @@
         "comments": 1
       },
       {
+        "number": 69512,
+        "title": "Complaint: Skydive usage consumes too much of the Pro allowance",
+        "url": "https://github.com/openai/codex/issues/69512",
+        "createdAt": "2026-12-20T02:56:53Z",
+        "state": "open",
+        "comments": 4
+      },
+      {
         "number": 69469,
         "title": "Show Skydive’s contribution to weekly allowance usage with measured sub‑1% precision",
         "url": "https://github.com/openai/codex/issues/69469",
@@ -102,17 +110,9 @@
         "createdAt": "2026-12-19T18:03:38Z",
         "state": "open",
         "comments": 2
-      },
-      {
-        "number": 69432,
-        "title": "[ChatGPT Android] Instant mode Send button intermittently disabled after shared usage exhaustion; switching conversations restores it",
-        "url": "https://github.com/openai/codex/issues/69432",
-        "createdAt": "2026-12-19T16:18:20Z",
-        "state": "open",
-        "comments": 2
       }
     ],
-    "total": 73,
+    "total": 74,
     "incomplete": false
   }
 }
