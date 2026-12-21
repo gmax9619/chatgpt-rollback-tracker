@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-21T14:57:42Z",
+  "checkedAt": "2026-12-21T22:32:53Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -47,6 +47,14 @@
     "since": "2026-12-14",
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-14+%22shared+usage%22&type=issues",
     "issues": [
+      {
+        "number": 69910,
+        "title": "Quota Disappearing Without Usage",
+        "url": "https://github.com/openai/codex/issues/69910",
+        "createdAt": "2026-12-21T19:44:31Z",
+        "state": "open",
+        "comments": 1
+      },
       {
         "number": 69806,
         "title": "Shared ChatGPT usage allowance dropped from 75% to 0% overnight without user activity",
@@ -102,17 +110,9 @@
         "createdAt": "2026-12-19T20:40:00Z",
         "state": "open",
         "comments": 1
-      },
-      {
-        "number": 69466,
-        "title": "[Codex App][Windows] Astra 6.3 recorded 6,202 model calls across 35 turns in one tool-heavy session",
-        "url": "https://github.com/openai/codex/issues/69466",
-        "createdAt": "2026-12-19T20:15:49Z",
-        "state": "open",
-        "comments": 3
       }
     ],
-    "total": 79,
+    "total": 81,
     "incomplete": false
   }
 }
