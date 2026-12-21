@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-21T00:22:08Z",
+  "checkedAt": "2026-12-21T05:59:59Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -48,6 +48,14 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-14+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 69709,
+        "title": "[Bug] GPT-6.3 Astra drains quota ~3x faster than usual — Plus 5-hour limit exhausted almost immediately",
+        "url": "https://github.com/openai/codex/issues/69709",
+        "createdAt": "2026-12-21T01:59:14Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
         "number": 69655,
         "title": "[Business] Suspected incorrect quota depletion when using GPT-6.2 Sol Instant with native GitHub tools",
         "url": "https://github.com/openai/codex/issues/69655",
@@ -93,7 +101,7 @@
         "url": "https://github.com/openai/codex/issues/69458",
         "createdAt": "2026-12-19T18:51:10Z",
         "state": "open",
-        "comments": 1
+        "comments": 2
       },
       {
         "number": 69457,
@@ -102,17 +110,9 @@
         "createdAt": "2026-12-19T18:50:50Z",
         "state": "open",
         "comments": 1
-      },
-      {
-        "number": 69453,
-        "title": "Abnormal quota depletion after ChatGPT/Codex usage merge — Possible incorrect scaling factor",
-        "url": "https://github.com/openai/codex/issues/69453",
-        "createdAt": "2026-12-19T18:10:07Z",
-        "state": "open",
-        "comments": 2
       }
     ],
-    "total": 76,
+    "total": 77,
     "incomplete": false
   }
 }
