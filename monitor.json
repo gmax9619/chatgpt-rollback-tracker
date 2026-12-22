@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-22T10:44:46Z",
+  "checkedAt": "2026-12-22T17:44:37Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -48,12 +48,28 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-15+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 70128,
+        "title": "[Plus] Severe usage limit regression, unexpected Instant usage charges, and removal of manual resets after Chat and Work merger",
+        "url": "https://github.com/openai/codex/issues/70128",
+        "createdAt": "2026-12-22T16:07:05Z",
+        "state": "open",
+        "comments": 2
+      },
+      {
+        "number": 70113,
+        "title": "[Plus][macOS] Weekly allowance exhausted; 100% of weekly limit attributed to Unknown and seven 5-hour windows depleted",
+        "url": "https://github.com/openai/codex/issues/70113",
+        "createdAt": "2026-12-22T14:48:40Z",
+        "state": "open",
+        "comments": 2
+      },
+      {
         "number": 70065,
         "title": "[Plus][ChatGPT Work] GPT-6.2 Sol Medium: 100% to 0% in 29 minutes and 17 seconds",
         "url": "https://github.com/openai/codex/issues/70065",
         "createdAt": "2026-12-22T10:10:24Z",
         "state": "open",
-        "comments": 1
+        "comments": 2
       },
       {
         "number": 70044,
@@ -85,7 +101,7 @@
         "url": "https://github.com/openai/codex/issues/69969",
         "createdAt": "2026-12-22T01:12:34Z",
         "state": "open",
-        "comments": 1
+        "comments": 2
       },
       {
         "number": 69910,
@@ -94,25 +110,9 @@
         "createdAt": "2026-12-21T19:44:31Z",
         "state": "open",
         "comments": 1
-      },
-      {
-        "number": 69806,
-        "title": "Shared ChatGPT usage allowance dropped from 75% to 0% overnight without user activity",
-        "url": "https://github.com/openai/codex/issues/69806",
-        "createdAt": "2026-12-21T11:11:54Z",
-        "state": "open",
-        "comments": 1
-      },
-      {
-        "number": 69759,
-        "title": "ChatGPT Windows 26.1215.41732: rapid shared Codex quota depletion after update (Plus)",
-        "url": "https://github.com/openai/codex/issues/69759",
-        "createdAt": "2026-12-21T06:42:20Z",
-        "state": "open",
-        "comments": 1
       }
     ],
-    "total": 83,
+    "total": 87,
     "incomplete": false
   }
 }
