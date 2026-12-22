@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-21T22:32:53Z",
+  "checkedAt": "2026-12-22T03:29:17Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -44,9 +44,17 @@
   },
   "community": {
     "state": "ok",
-    "since": "2026-12-14",
-    "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-14+%22shared+usage%22&type=issues",
+    "since": "2026-12-15",
+    "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-15+%22shared+usage%22&type=issues",
     "issues": [
+      {
+        "number": 69969,
+        "title": "Codex excessive usage consumption — 10% of the 5-hour limit consumed in only 8 seconds on Plus",
+        "url": "https://github.com/openai/codex/issues/69969",
+        "createdAt": "2026-12-22T01:12:34Z",
+        "state": "open",
+        "comments": 1
+      },
       {
         "number": 69910,
         "title": "Quota Disappearing Without Usage",
@@ -102,17 +110,9 @@
         "createdAt": "2026-12-20T02:56:53Z",
         "state": "open",
         "comments": 5
-      },
-      {
-        "number": 69469,
-        "title": "Show Skydive’s contribution to weekly allowance usage with measured sub‑1% precision",
-        "url": "https://github.com/openai/codex/issues/69469",
-        "createdAt": "2026-12-19T20:40:00Z",
-        "state": "open",
-        "comments": 1
       }
     ],
-    "total": 81,
+    "total": 79,
     "incomplete": false
   }
 }
