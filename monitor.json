@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-22T03:29:17Z",
+  "checkedAt": "2026-12-22T10:44:46Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -48,6 +48,38 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-15+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 70065,
+        "title": "[Plus][ChatGPT Work] GPT-6.2 Sol Medium: 100% to 0% in 29 minutes and 17 seconds",
+        "url": "https://github.com/openai/codex/issues/70065",
+        "createdAt": "2026-12-22T10:10:24Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 70044,
+        "title": "[Windows][Pro] Weekly allowance jumped from 14% to 49% used with the same reset window",
+        "url": "https://github.com/openai/codex/issues/70044",
+        "createdAt": "2026-12-22T08:05:00Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 70024,
+        "title": "[Plus][Codex] Sol 6.2 High hit the 5-hour limit in ~20 min vs ~30 min previously on Astra 6.3 High",
+        "url": "https://github.com/openai/codex/issues/70024",
+        "createdAt": "2026-12-22T07:17:32Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 69996,
+        "title": "Bug: Codex rejects all GPT-6.3 Astra requests despite 19% weekly allowance remaining on Pro 100",
+        "url": "https://github.com/openai/codex/issues/69996",
+        "createdAt": "2026-12-22T05:18:07Z",
+        "state": "closed",
+        "comments": 1
+      },
+      {
         "number": 69969,
         "title": "Codex excessive usage consumption — 10% of the 5-hour limit consumed in only 8 seconds on Plus",
         "url": "https://github.com/openai/codex/issues/69969",
@@ -78,41 +110,9 @@
         "createdAt": "2026-12-21T06:42:20Z",
         "state": "open",
         "comments": 1
-      },
-      {
-        "number": 69709,
-        "title": "[Bug] GPT-6.3 Astra drains quota ~3x faster than usual — Plus 5-hour limit exhausted almost immediately",
-        "url": "https://github.com/openai/codex/issues/69709",
-        "createdAt": "2026-12-21T01:59:14Z",
-        "state": "open",
-        "comments": 1
-      },
-      {
-        "number": 69655,
-        "title": "[Business] Suspected incorrect quota depletion when using GPT-6.2 Sol Instant with native GitHub tools",
-        "url": "https://github.com/openai/codex/issues/69655",
-        "createdAt": "2026-12-20T18:12:36Z",
-        "state": "open",
-        "comments": 5
-      },
-      {
-        "number": 69538,
-        "title": "Clarify whether image generation directly in a Dot chat counts toward shared ChatGPT/Codex usage",
-        "url": "https://github.com/openai/codex/issues/69538",
-        "createdAt": "2026-12-20T05:58:51Z",
-        "state": "open",
-        "comments": 1
-      },
-      {
-        "number": 69512,
-        "title": "Complaint: Skydive usage consumes too much of the Pro allowance",
-        "url": "https://github.com/openai/codex/issues/69512",
-        "createdAt": "2026-12-20T02:56:53Z",
-        "state": "open",
-        "comments": 5
       }
     ],
-    "total": 79,
+    "total": 83,
     "incomplete": false
   }
 }
