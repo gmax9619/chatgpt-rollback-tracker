@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-23T16:56:29Z",
+  "checkedAt": "2026-12-23T21:54:19Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -48,6 +48,46 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-16+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 70408,
+        "title": "Single Codex request exhausts 100% of 5-hour allowance in 10 minutes — severe usage regression",
+        "url": "https://github.com/openai/codex/issues/70408",
+        "createdAt": "2026-12-23T21:47:31Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 70378,
+        "title": "Entire 5-hour usage allowance exhausted in 4m 26s after resuming a short conversation — Plus / GPT-6 Astra Medium",
+        "url": "https://github.com/openai/codex/issues/70378",
+        "createdAt": "2026-12-23T19:01:17Z",
+        "state": "open",
+        "comments": 2
+      },
+      {
+        "number": 70375,
+        "title": "[Plus][macOS] GPT-6.2 Sol allowance metering after Dec 14: 4.15× higher 5h usage per estimated credit at zero initial cache vs 1.02× at high reuse",
+        "url": "https://github.com/openai/codex/issues/70375",
+        "createdAt": "2026-12-23T18:32:41Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 70367,
+        "title": "Allow existing conversations to switch to Instant after shared usage limit is reached",
+        "url": "https://github.com/openai/codex/issues/70367",
+        "createdAt": "2026-12-23T18:05:39Z",
+        "state": "open",
+        "comments": 2
+      },
+      {
+        "number": 70357,
+        "title": "Feature request: Per-automation usage budgets and runaway execution protection",
+        "url": "https://github.com/openai/codex/issues/70357",
+        "createdAt": "2026-12-23T17:10:59Z",
+        "state": "open",
+        "comments": 0
+      },
+      {
         "number": 70277,
         "title": "Adding another Plus account seeing the same unidentifiable `\"Untitled chat\"` entries in **Settings → Usage → Top chats** after the shared ChatGPT/Codex limit rollout.",
         "url": "https://github.com/openai/codex/issues/70277",
@@ -70,49 +110,9 @@
         "createdAt": "2026-12-22T16:07:05Z",
         "state": "open",
         "comments": 6
-      },
-      {
-        "number": 70113,
-        "title": "[Plus][macOS] Weekly allowance exhausted; 100% of weekly limit attributed to Unknown and seven 5-hour windows depleted",
-        "url": "https://github.com/openai/codex/issues/70113",
-        "createdAt": "2026-12-22T14:48:40Z",
-        "state": "open",
-        "comments": 2
-      },
-      {
-        "number": 70065,
-        "title": "[Plus][ChatGPT Work] GPT-6.2 Sol Medium: 100% to 0% in 29 minutes and 17 seconds",
-        "url": "https://github.com/openai/codex/issues/70065",
-        "createdAt": "2026-12-22T10:10:24Z",
-        "state": "open",
-        "comments": 3
-      },
-      {
-        "number": 70044,
-        "title": "[Windows][Pro] Weekly allowance jumped from 14% to 49% used with the same reset window",
-        "url": "https://github.com/openai/codex/issues/70044",
-        "createdAt": "2026-12-22T08:05:00Z",
-        "state": "open",
-        "comments": 3
-      },
-      {
-        "number": 70024,
-        "title": "[Plus][Codex] Sol 6.2 High hit the 5-hour limit in ~20 min vs ~30 min previously on Astra 6.3 High",
-        "url": "https://github.com/openai/codex/issues/70024",
-        "createdAt": "2026-12-22T07:17:32Z",
-        "state": "open",
-        "comments": 1
-      },
-      {
-        "number": 69997,
-        "title": "Excessive weekly usage consumption caused by suspected context replacement and cache degradation in long-running subagents",
-        "url": "https://github.com/openai/codex/issues/69997",
-        "createdAt": "2026-12-22T05:21:26Z",
-        "state": "open",
-        "comments": 2
       }
     ],
-    "total": 80,
+    "total": 85,
     "incomplete": false
   }
 }
