@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-23T09:50:31Z",
+  "checkedAt": "2026-12-23T16:56:29Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -69,7 +69,7 @@
         "url": "https://github.com/openai/codex/issues/70128",
         "createdAt": "2026-12-22T16:07:05Z",
         "state": "open",
-        "comments": 3
+        "comments": 6
       },
       {
         "number": 70113,
@@ -104,15 +104,15 @@
         "comments": 1
       },
       {
-        "number": 69996,
-        "title": "Bug: Codex rejects all GPT-6.3 Astra requests despite 19% weekly allowance remaining on Pro 100",
-        "url": "https://github.com/openai/codex/issues/69996",
-        "createdAt": "2026-12-22T05:18:07Z",
-        "state": "closed",
-        "comments": 1
+        "number": 69997,
+        "title": "Excessive weekly usage consumption caused by suspected context replacement and cache degradation in long-running subagents",
+        "url": "https://github.com/openai/codex/issues/69997",
+        "createdAt": "2026-12-22T05:21:26Z",
+        "state": "open",
+        "comments": 2
       }
     ],
-    "total": 79,
+    "total": 80,
     "incomplete": false
   }
 }
