@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-23T02:53:08Z",
+  "checkedAt": "2026-12-23T09:50:31Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -47,6 +47,14 @@
     "since": "2026-12-16",
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-16+%22shared+usage%22&type=issues",
     "issues": [
+      {
+        "number": 70277,
+        "title": "Adding another Plus account seeing the same unidentifiable `\"Untitled chat\"` entries in **Settings → Usage → Top chats** after the shared ChatGPT/Codex limit rollout.",
+        "url": "https://github.com/openai/codex/issues/70277",
+        "createdAt": "2026-12-23T08:52:17Z",
+        "state": "open",
+        "comments": 1
+      },
       {
         "number": 70191,
         "title": "[Plus][Windows][Dots/Work] Shared usage depletion/reset anomalies, repeated refusals, session loss and Remote MCP approval regressions",
@@ -102,17 +110,9 @@
         "createdAt": "2026-12-22T05:18:07Z",
         "state": "closed",
         "comments": 1
-      },
-      {
-        "number": 69969,
-        "title": "Codex excessive usage consumption — 10% of the 5-hour limit consumed in only 8 seconds on Plus",
-        "url": "https://github.com/openai/codex/issues/69969",
-        "createdAt": "2026-12-22T01:12:34Z",
-        "state": "open",
-        "comments": 2
       }
     ],
-    "total": 78,
+    "total": 79,
     "incomplete": false
   }
 }
