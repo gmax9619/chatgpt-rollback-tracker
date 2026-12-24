@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-24T16:38:52Z",
+  "checkedAt": "2026-12-24T21:41:14Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -47,6 +47,14 @@
     "since": "2026-12-17",
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-17+%22shared+usage%22&type=issues",
     "issues": [
+      {
+        "number": 70602,
+        "title": "[macOS][Skydive] Task waiting on an unanswered clarification question stayed active for 7h 49m and kept consuming weekly usage",
+        "url": "https://github.com/openai/codex/issues/70602",
+        "createdAt": "2026-12-24T20:29:41Z",
+        "state": "open",
+        "comments": 0
+      },
       {
         "number": 70516,
         "title": "[ChatGPT Plus] When ChatGPT Cannot Explain Its Own Billing — A Christmas Eve Experiment and the Refusal of Further Support Escalation",
@@ -102,17 +110,9 @@
         "createdAt": "2026-12-23T17:10:59Z",
         "state": "open",
         "comments": 0
-      },
-      {
-        "number": 70277,
-        "title": "Adding another Plus account seeing the same unidentifiable `\"Untitled chat\"` entries in **Settings → Usage → Top chats** after the shared ChatGPT/Codex limit rollout.",
-        "url": "https://github.com/openai/codex/issues/70277",
-        "createdAt": "2026-12-23T08:52:17Z",
-        "state": "open",
-        "comments": 1
       }
     ],
-    "total": 60,
+    "total": 61,
     "incomplete": false
   }
 }
