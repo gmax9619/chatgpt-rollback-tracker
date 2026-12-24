@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-24T02:29:29Z",
+  "checkedAt": "2026-12-24T09:17:27Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -48,12 +48,20 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-17+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 70426,
+        "title": "Plus shared allowance: abrupt changes in reported consumption with Luna Low after December rollout",
+        "url": "https://github.com/openai/codex/issues/70426",
+        "createdAt": "2026-12-24T00:03:10Z",
+        "state": "open",
+        "comments": 2
+      },
+      {
         "number": 70408,
-        "title": "Single Codex request exhausts 100% of 5-hour allowance in 10 minutes — severe usage regression",
+        "title": "Single Codex request exhausts 30% of 5-hour allowance in 10 minutes — severe usage regression",
         "url": "https://github.com/openai/codex/issues/70408",
         "createdAt": "2026-12-23T21:47:31Z",
         "state": "open",
-        "comments": 1
+        "comments": 2
       },
       {
         "number": 70378,
@@ -69,7 +77,7 @@
         "url": "https://github.com/openai/codex/issues/70375",
         "createdAt": "2026-12-23T18:32:41Z",
         "state": "open",
-        "comments": 1
+        "comments": 3
       },
       {
         "number": 70367,
@@ -102,17 +110,9 @@
         "createdAt": "2026-12-23T00:54:23Z",
         "state": "open",
         "comments": 1
-      },
-      {
-        "number": 70128,
-        "title": "[Plus] Severe usage limit regression, unexpected Instant usage charges, and removal of manual resets after Chat and Work merger",
-        "url": "https://github.com/openai/codex/issues/70128",
-        "createdAt": "2026-12-22T16:07:05Z",
-        "state": "open",
-        "comments": 6
       }
     ],
-    "total": 58,
+    "total": 59,
     "incomplete": false
   }
 }
