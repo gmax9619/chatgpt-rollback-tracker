@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-25T08:54:53Z",
+  "checkedAt": "2026-12-25T16:29:22Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -47,6 +47,14 @@
     "since": "2026-12-18",
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-18+%22shared+usage%22&type=issues",
     "issues": [
+      {
+        "number": 70742,
+        "title": "[Plus][Dots/Work] Shared 5-hour allowance dropped 100% to 77% during Dot-only interval after Chat/Work merger",
+        "url": "https://github.com/openai/codex/issues/70742",
+        "createdAt": "2026-12-25T15:29:35Z",
+        "state": "open",
+        "comments": 1
+      },
       {
         "number": 70602,
         "title": "[macOS][Skydive] Task waiting on an unanswered clarification question stayed active for 7h 49m and kept consuming weekly usage",
@@ -102,17 +110,9 @@
         "createdAt": "2026-12-23T18:05:39Z",
         "state": "open",
         "comments": 2
-      },
-      {
-        "number": 70357,
-        "title": "Feature request: Per-automation usage budgets and runaway execution protection",
-        "url": "https://github.com/openai/codex/issues/70357",
-        "createdAt": "2026-12-23T17:10:59Z",
-        "state": "open",
-        "comments": 0
       }
     ],
-    "total": 52,
+    "total": 53,
     "incomplete": false
   }
 }
