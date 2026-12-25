@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-24T21:41:14Z",
+  "checkedAt": "2026-12-25T01:56:36Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -44,8 +44,8 @@
   },
   "community": {
     "state": "ok",
-    "since": "2026-12-17",
-    "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-17+%22shared+usage%22&type=issues",
+    "since": "2026-12-18",
+    "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-18+%22shared+usage%22&type=issues",
     "issues": [
       {
         "number": 70602,
@@ -112,7 +112,7 @@
         "comments": 0
       }
     ],
-    "total": 61,
+    "total": 52,
     "incomplete": false
   }
 }
