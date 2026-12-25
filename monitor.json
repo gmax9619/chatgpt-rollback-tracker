@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-25T16:29:22Z",
+  "checkedAt": "2026-12-25T21:33:32Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -85,7 +85,7 @@
         "url": "https://github.com/openai/codex/issues/70408",
         "createdAt": "2026-12-23T21:47:31Z",
         "state": "open",
-        "comments": 3
+        "comments": 5
       },
       {
         "number": 70378,
