@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-26T14:36:39Z",
+  "checkedAt": "2026-12-26T19:06:21Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -48,6 +48,14 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-19+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 70891,
+        "title": "Optional usage pooling across multiple paid accounts owned by the same user",
+        "url": "https://github.com/openai/codex/issues/70891",
+        "createdAt": "2026-12-26T14:44:27Z",
+        "state": "open",
+        "comments": 0
+      },
+      {
         "number": 70884,
         "title": "[Dots] Native subagent creation and management unavailable across all models on Pro 100",
         "url": "https://github.com/openai/codex/issues/70884",
@@ -61,7 +69,7 @@
         "url": "https://github.com/openai/codex/issues/70851",
         "createdAt": "2026-12-26T10:21:02Z",
         "state": "open",
-        "comments": 1
+        "comments": 2
       },
       {
         "number": 70780,
@@ -69,7 +77,7 @@
         "url": "https://github.com/openai/codex/issues/70780",
         "createdAt": "2026-12-26T01:06:21Z",
         "state": "open",
-        "comments": 1
+        "comments": 2
       },
       {
         "number": 70742,
@@ -102,17 +110,9 @@
         "createdAt": "2026-12-24T00:03:10Z",
         "state": "open",
         "comments": 5
-      },
-      {
-        "number": 70408,
-        "title": "Single Codex request exhausts 30% of 5-hour allowance in 10 minutes — severe usage regression",
-        "url": "https://github.com/openai/codex/issues/70408",
-        "createdAt": "2026-12-23T21:47:31Z",
-        "state": "open",
-        "comments": 5
       }
     ],
-    "total": 45,
+    "total": 46,
     "incomplete": false
   }
 }
