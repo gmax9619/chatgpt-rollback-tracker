@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-26T07:51:24Z",
+  "checkedAt": "2026-12-26T14:36:39Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -48,6 +48,22 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-19+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 70884,
+        "title": "[Dots] Native subagent creation and management unavailable across all models on Pro 100",
+        "url": "https://github.com/openai/codex/issues/70884",
+        "createdAt": "2026-12-26T13:58:23Z",
+        "state": "open",
+        "comments": 0
+      },
+      {
+        "number": 70851,
+        "title": "[macOS][Plus][GPT-6.2 Sol XHigh] 5-hour quota 10%→99% in one 16-minute turn despite 99.77% cache reuse",
+        "url": "https://github.com/openai/codex/issues/70851",
+        "createdAt": "2026-12-26T10:21:02Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
         "number": 70780,
         "title": "Astra 6.3 vs day one, up to 90.6% less reasoning and 67.1% less output per request on $200 Pro. 93% of my $500 week in 46h 44m",
         "url": "https://github.com/openai/codex/issues/70780",
@@ -85,7 +101,7 @@
         "url": "https://github.com/openai/codex/issues/70426",
         "createdAt": "2026-12-24T00:03:10Z",
         "state": "open",
-        "comments": 3
+        "comments": 5
       },
       {
         "number": 70408,
@@ -94,25 +110,9 @@
         "createdAt": "2026-12-23T21:47:31Z",
         "state": "open",
         "comments": 5
-      },
-      {
-        "number": 70378,
-        "title": "Entire 5-hour usage allowance exhausted in 4m 26s after resuming a short conversation — Plus / GPT-6 Astra Medium",
-        "url": "https://github.com/openai/codex/issues/70378",
-        "createdAt": "2026-12-23T19:01:17Z",
-        "state": "open",
-        "comments": 3
-      },
-      {
-        "number": 70375,
-        "title": "[Plus][macOS] GPT-6.2 Sol allowance metering after Dec 14: 4.15× higher 5h usage per estimated credit at zero initial cache vs 1.02× at high reuse",
-        "url": "https://github.com/openai/codex/issues/70375",
-        "createdAt": "2026-12-23T18:32:41Z",
-        "state": "open",
-        "comments": 3
       }
     ],
-    "total": 42,
+    "total": 45,
     "incomplete": false
   }
 }
