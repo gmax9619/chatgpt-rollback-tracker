@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T15:45:24Z",
+  "checkedAt": "2026-12-27T20:13:44Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -48,6 +48,22 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-20+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 71236,
+        "title": "Add a way to dispute incorrect shared usage deductions and reset removals",
+        "url": "https://github.com/openai/codex/issues/71236",
+        "createdAt": "2026-12-27T18:24:27Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 71202,
+        "title": "[macOS][Pro 100] Weekly usage refresh errors around holiday reset leave reset state unclear",
+        "url": "https://github.com/openai/codex/issues/71202",
+        "createdAt": "2026-12-27T16:03:00Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
         "number": 71182,
         "title": "**Abnormally high usage quota depletion – GPT-6.3 Astra Low – ChatGPT Plus**",
         "url": "https://github.com/openai/codex/issues/71182",
@@ -94,25 +110,9 @@
         "createdAt": "2026-12-26T13:58:23Z",
         "state": "open",
         "comments": 0
-      },
-      {
-        "number": 70851,
-        "title": "[macOS][Plus][GPT-6.2 Sol XHigh] 5-hour quota 10%→99% in one 16-minute turn despite 99.77% cache reuse",
-        "url": "https://github.com/openai/codex/issues/70851",
-        "createdAt": "2026-12-26T10:21:02Z",
-        "state": "open",
-        "comments": 3
-      },
-      {
-        "number": 70825,
-        "title": "Abnormally fast quota consumption on Plus with GPT-6.2 Sol, even with Medium reasoning",
-        "url": "https://github.com/openai/codex/issues/70825",
-        "createdAt": "2026-12-26T08:11:47Z",
-        "state": "open",
-        "comments": 5
       }
     ],
-    "total": 38,
+    "total": 40,
     "incomplete": false
   }
 }
