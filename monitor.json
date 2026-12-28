@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T06:08:45Z",
+  "checkedAt": "2026-12-28T16:58:56Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -48,12 +48,44 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-21+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 71396,
+        "title": "Excessive and unpredictable usage limit consumption: 22% of the 5-hour quota consumed by a single GPT-6.2 Sol Medium request on ChatGPT Plus",
+        "url": "https://github.com/openai/codex/issues/71396",
+        "createdAt": "2026-12-28T13:12:01Z",
+        "state": "open",
+        "comments": 3
+      },
+      {
+        "number": 71393,
+        "title": "Business Subscription Complaint – Shared Usage Limits and Subscription Cancellation on January 1, 2027",
+        "url": "https://github.com/openai/codex/issues/71393",
+        "createdAt": "2026-12-28T13:10:57Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 71332,
+        "title": "Windows desktop: Stop briefly disables then returns in a stuck nested side chat, even after restart",
+        "url": "https://github.com/openai/codex/issues/71332",
+        "createdAt": "2026-12-28T07:45:50Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
+        "number": 71321,
+        "title": "Unexpectedly rapid weekly allowance depletion after the latest reset (Pro)",
+        "url": "https://github.com/openai/codex/issues/71321",
+        "createdAt": "2026-12-28T05:37:06Z",
+        "state": "open",
+        "comments": 4
+      },
+      {
         "number": 71236,
         "title": "Add a way to dispute incorrect shared usage deductions and reset removals",
         "url": "https://github.com/openai/codex/issues/71236",
         "createdAt": "2026-12-27T18:24:27Z",
         "state": "open",
-        "comments": 1
+        "comments": 3
       },
       {
         "number": 71202,
@@ -69,7 +101,7 @@
         "url": "https://github.com/openai/codex/issues/71182",
         "createdAt": "2026-12-27T14:06:14Z",
         "state": "open",
-        "comments": 2
+        "comments": 3
       },
       {
         "number": 71142,
@@ -77,42 +109,10 @@
         "url": "https://github.com/openai/codex/issues/71142",
         "createdAt": "2026-12-27T09:38:25Z",
         "state": "open",
-        "comments": 1
-      },
-      {
-        "number": 71053,
-        "title": "[macOS][Plus] Five-hour allowance fell from 89% to 4% between Codex sessions with the same reset time",
-        "url": "https://github.com/openai/codex/issues/71053",
-        "createdAt": "2026-12-27T04:29:33Z",
-        "state": "open",
         "comments": 2
-      },
-      {
-        "number": 71008,
-        "title": "GPT-6.2 Sol consumes the 5-hour usage limit 4–9 times faster than before",
-        "url": "https://github.com/openai/codex/issues/71008",
-        "createdAt": "2026-12-27T01:27:37Z",
-        "state": "open",
-        "comments": 2
-      },
-      {
-        "number": 70891,
-        "title": "Optional usage pooling across multiple paid accounts owned by the same user",
-        "url": "https://github.com/openai/codex/issues/70891",
-        "createdAt": "2026-12-26T14:44:27Z",
-        "state": "open",
-        "comments": 0
-      },
-      {
-        "number": 70884,
-        "title": "[Dots] Native subagent creation and management unavailable across all models on Pro 100",
-        "url": "https://github.com/openai/codex/issues/70884",
-        "createdAt": "2026-12-26T13:58:23Z",
-        "state": "open",
-        "comments": 0
       }
     ],
-    "total": 36,
+    "total": 40,
     "incomplete": false
   }
 }
