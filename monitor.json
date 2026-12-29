@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T01:01:54Z",
+  "checkedAt": "2026-12-29T08:13:27Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -48,6 +48,22 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-22+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 71502,
+        "title": "ChatGPT Plus quota drops rapidly during Instant image editing — urgent request for transparent usage accounting",
+        "url": "https://github.com/openai/codex/issues/71502",
+        "createdAt": "2026-12-29T05:42:54Z",
+        "state": "open",
+        "comments": 2
+      },
+      {
+        "number": 71487,
+        "title": "[Pro 100] Weekly quota oscillates 48% → 100% → 48% → 100% with reset timestamp reverting (direct RPC telemetry)",
+        "url": "https://github.com/openai/codex/issues/71487",
+        "createdAt": "2026-12-29T03:30:07Z",
+        "state": "open",
+        "comments": 1
+      },
+      {
         "number": 71396,
         "title": "Excessive and unpredictable usage limit consumption: 22% of the 5-hour quota consumed by a single GPT-6.2 Sol Medium request on ChatGPT Plus",
         "url": "https://github.com/openai/codex/issues/71396",
@@ -94,25 +110,9 @@
         "createdAt": "2026-12-27T16:03:00Z",
         "state": "open",
         "comments": 1
-      },
-      {
-        "number": 71182,
-        "title": "**Abnormally high usage quota depletion – GPT-6.3 Astra Low – ChatGPT Plus**",
-        "url": "https://github.com/openai/codex/issues/71182",
-        "createdAt": "2026-12-27T14:06:14Z",
-        "state": "open",
-        "comments": 4
-      },
-      {
-        "number": 71142,
-        "title": "Codex Desktop: rapid quota depletion during multi-chat coordination (89 coordinator requests in 11m26s)",
-        "url": "https://github.com/openai/codex/issues/71142",
-        "createdAt": "2026-12-27T09:38:25Z",
-        "state": "open",
-        "comments": 2
       }
     ],
-    "total": 35,
+    "total": 37,
     "incomplete": false
   }
 }
