@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T08:13:27Z",
+  "checkedAt": "2026-12-29T16:38:59Z",
   "policy": {
     "state": "matched",
     "sources": [
@@ -48,6 +48,22 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-22+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 71553,
+        "title": "Unexpected Chat Mode Switching, Reasoning Effort Reset, and Quota Consumption in Codex Project Workflow",
+        "url": "https://github.com/openai/codex/issues/71553",
+        "createdAt": "2026-12-29T11:00:02Z",
+        "state": "open",
+        "comments": 0
+      },
+      {
+        "number": 71531,
+        "title": "[ChatGPT Plus] Instant unexpectedly transitions to Work with automatic higher intelligence disabled",
+        "url": "https://github.com/openai/codex/issues/71531",
+        "createdAt": "2026-12-29T08:14:25Z",
+        "state": "open",
+        "comments": 0
+      },
+      {
         "number": 71502,
         "title": "ChatGPT Plus quota drops rapidly during Instant image editing — urgent request for transparent usage accounting",
         "url": "https://github.com/openai/codex/issues/71502",
@@ -61,7 +77,7 @@
         "url": "https://github.com/openai/codex/issues/71487",
         "createdAt": "2026-12-29T03:30:07Z",
         "state": "open",
-        "comments": 1
+        "comments": 2
       },
       {
         "number": 71396,
@@ -93,26 +109,10 @@
         "url": "https://github.com/openai/codex/issues/71321",
         "createdAt": "2026-12-28T05:37:06Z",
         "state": "open",
-        "comments": 4
-      },
-      {
-        "number": 71236,
-        "title": "Add a way to dispute incorrect shared usage deductions and reset removals",
-        "url": "https://github.com/openai/codex/issues/71236",
-        "createdAt": "2026-12-27T18:24:27Z",
-        "state": "open",
-        "comments": 3
-      },
-      {
-        "number": 71202,
-        "title": "[macOS][Pro 100] Weekly usage refresh errors around holiday reset leave reset state unclear",
-        "url": "https://github.com/openai/codex/issues/71202",
-        "createdAt": "2026-12-27T16:03:00Z",
-        "state": "open",
-        "comments": 1
+        "comments": 5
       }
     ],
-    "total": 37,
+    "total": 39,
     "incomplete": false
   }
 }
