@@ -1,26 +1,28 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T16:38:59Z",
+  "checkedAt": "2026-12-29T22:29:04Z",
   "policy": {
-    "state": "matched",
+    "state": "review",
     "sources": [
       {
         "name": "Shared usage policy",
         "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
-        "state": "matched",
+        "state": "review",
         "missing": [],
         "mode": "check",
-        "reason": "matched",
-        "fingerprint": "91957ff8d841c5511631d5db9663977197e62d22da415c73210315e96a507923"
+        "reason": "changed",
+        "fingerprint": "e55836220ff2b6ccb8becf3df14a17a5d12349ed1132125186f705c4ae6a4a31",
+        "changedAt": "2026-12-29T22:29:04Z"
       },
       {
         "name": "Usage guidance",
         "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-chatgpt-and-codex",
-        "state": "matched",
+        "state": "review",
         "missing": [],
         "mode": "check",
-        "reason": "matched",
-        "fingerprint": "ca5dea29d54c67c6f6c04e7d7bf821d0c59563ace4f68a3626f4e98600a185a1"
+        "reason": "changed",
+        "fingerprint": "907f4f29ea91711d30ec91b05accfb703c228acda5779f2d3c05ae7401d7412f",
+        "changedAt": "2026-12-29T22:29:04Z"
       },
       {
         "name": "Official release notes",
@@ -47,6 +49,14 @@
     "since": "2026-12-22",
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-22+%22shared+usage%22&type=issues",
     "issues": [
+      {
+        "number": 71627,
+        "title": "macOS ChatGPT app blocks existing Instant chats after hitting Codex/shared usage limit (only new Instant chats work)",
+        "url": "https://github.com/openai/codex/issues/71627",
+        "createdAt": "2026-12-29T19:50:26Z",
+        "state": "open",
+        "comments": 1
+      },
       {
         "number": 71553,
         "title": "Unexpected Chat Mode Switching, Reasoning Effort Reset, and Quota Consumption in Codex Project Workflow",
@@ -102,17 +112,9 @@
         "createdAt": "2026-12-28T07:45:50Z",
         "state": "open",
         "comments": 1
-      },
-      {
-        "number": 71321,
-        "title": "Unexpectedly rapid weekly allowance depletion after the latest reset (Pro)",
-        "url": "https://github.com/openai/codex/issues/71321",
-        "createdAt": "2026-12-28T05:37:06Z",
-        "state": "open",
-        "comments": 5
       }
     ],
-    "total": 39,
+    "total": 40,
     "incomplete": false
   }
 }
