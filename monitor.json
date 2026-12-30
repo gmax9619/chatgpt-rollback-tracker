@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T22:29:04Z",
+  "checkedAt": "2026-12-30T02:58:52Z",
   "policy": {
     "state": "review",
     "sources": [
@@ -46,9 +46,17 @@
   },
   "community": {
     "state": "ok",
-    "since": "2026-12-22",
-    "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-22+%22shared+usage%22&type=issues",
+    "since": "2026-12-23",
+    "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-23+%22shared+usage%22&type=issues",
     "issues": [
+      {
+        "number": 71677,
+        "title": "[CLI] Uncontrolled temporary-structured request loop causing usage exhaustion and excessive CPU utilization",
+        "url": "https://github.com/openai/codex/issues/71677",
+        "createdAt": "2026-12-30T02:52:57Z",
+        "state": "open",
+        "comments": 0
+      },
       {
         "number": 71627,
         "title": "macOS ChatGPT app blocks existing Instant chats after hitting Codex/shared usage limit (only new Instant chats work)",
@@ -104,17 +112,9 @@
         "createdAt": "2026-12-28T13:10:57Z",
         "state": "open",
         "comments": 1
-      },
-      {
-        "number": 71332,
-        "title": "Windows desktop: Stop briefly disables then returns in a stuck nested side chat, even after restart",
-        "url": "https://github.com/openai/codex/issues/71332",
-        "createdAt": "2026-12-28T07:45:50Z",
-        "state": "open",
-        "comments": 1
       }
     ],
-    "total": 40,
+    "total": 32,
     "incomplete": false
   }
 }
