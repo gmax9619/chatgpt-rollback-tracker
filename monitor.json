@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T18:01:30Z",
+  "checkedAt": "2026-12-30T23:30:50Z",
   "policy": {
     "state": "review",
     "sources": [
@@ -50,12 +50,12 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-23+%22shared+usage%22&type=issues",
     "issues": [
       {
-        "number": 71808,
-        "title": "[Windows][Skydive] 10h40 of activity with empty task_ids after pause and ~40% drop in weekly allowance",
-        "url": "https://github.com/openai/codex/issues/71808",
-        "createdAt": "2026-12-30T17:24:36Z",
+        "number": 71824,
+        "title": "Make monthly API credits permanent and protect Plus reasoning access",
+        "url": "https://github.com/openai/codex/issues/71824",
+        "createdAt": "2026-12-30T19:59:44Z",
         "state": "open",
-        "comments": 2
+        "comments": 1
       },
       {
         "number": 71794,
@@ -71,7 +71,7 @@
         "url": "https://github.com/openai/codex/issues/71786",
         "createdAt": "2026-12-30T14:27:07Z",
         "state": "open",
-        "comments": 1
+        "comments": 4
       },
       {
         "number": 71707,
@@ -114,7 +114,7 @@
         "comments": 0
       }
     ],
-    "total": 36,
+    "total": 37,
     "incomplete": false
   }
 }
