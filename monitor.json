@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T02:58:52Z",
+  "checkedAt": "2026-12-30T10:35:30Z",
   "policy": {
     "state": "review",
     "sources": [
@@ -50,12 +50,20 @@
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-23+%22shared+usage%22&type=issues",
     "issues": [
       {
+        "number": 71707,
+        "title": "Codex CLI: detect missing usage events across rollout and OTLP, including a lost final call",
+        "url": "https://github.com/openai/codex/issues/71707",
+        "createdAt": "2026-12-30T06:45:37Z",
+        "state": "open",
+        "comments": 0
+      },
+      {
         "number": 71677,
         "title": "[CLI] Uncontrolled temporary-structured request loop causing usage exhaustion and excessive CPU utilization",
         "url": "https://github.com/openai/codex/issues/71677",
         "createdAt": "2026-12-30T02:52:57Z",
         "state": "open",
-        "comments": 0
+        "comments": 1
       },
       {
         "number": 71627,
@@ -104,17 +112,9 @@
         "createdAt": "2026-12-28T13:12:01Z",
         "state": "open",
         "comments": 3
-      },
-      {
-        "number": 71393,
-        "title": "Business Subscription Complaint – Shared Usage Limits and Subscription Cancellation on January 1, 2027",
-        "url": "https://github.com/openai/codex/issues/71393",
-        "createdAt": "2026-12-28T13:10:57Z",
-        "state": "open",
-        "comments": 1
       }
     ],
-    "total": 32,
+    "total": 33,
     "incomplete": false
   }
 }
