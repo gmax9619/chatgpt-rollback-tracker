@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T23:30:50Z",
+  "checkedAt": "2026-12-31T03:52:18Z",
   "policy": {
     "state": "review",
     "sources": [
@@ -11,8 +11,8 @@
         "missing": [],
         "mode": "check",
         "reason": "changed",
-        "fingerprint": "e55836220ff2b6ccb8becf3df14a17a5d12349ed1132125186f705c4ae6a4a31",
-        "changedAt": "2026-12-29T22:29:04Z"
+        "fingerprint": "4665ee8b9c45434e664f88c29ee2fc36da94530cd6d6f7c16cd2d9f6598717d5",
+        "changedAt": "2026-12-31T03:52:18Z"
       },
       {
         "name": "Usage guidance",
@@ -46,9 +46,25 @@
   },
   "community": {
     "state": "ok",
-    "since": "2026-12-23",
-    "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-23+%22shared+usage%22&type=issues",
+    "since": "2026-12-24",
+    "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-24+%22shared+usage%22&type=issues",
     "issues": [
+      {
+        "number": 71859,
+        "title": "Flexible Monthly Usage Limits and Credit Rollover for Plus and Pro Subscribers",
+        "url": "https://github.com/openai/codex/issues/71859",
+        "createdAt": "2026-12-31T02:04:58Z",
+        "state": "open",
+        "comments": 0
+      },
+      {
+        "number": 71858,
+        "title": "[Pro][Dots] Only a dot waiting for a website sign-in was left running overnight, and my weekly allowance dropped 31 points (81% → 50%)",
+        "url": "https://github.com/openai/codex/issues/71858",
+        "createdAt": "2026-12-31T02:03:37Z",
+        "state": "open",
+        "comments": 1
+      },
       {
         "number": 71824,
         "title": "Make monthly API credits permanent and protect Plus reasoning access",
@@ -87,7 +103,7 @@
         "url": "https://github.com/openai/codex/issues/71677",
         "createdAt": "2026-12-30T02:52:57Z",
         "state": "open",
-        "comments": 1
+        "comments": 2
       },
       {
         "number": 71627,
@@ -96,25 +112,9 @@
         "createdAt": "2026-12-29T19:50:26Z",
         "state": "open",
         "comments": 1
-      },
-      {
-        "number": 71553,
-        "title": "Unexpected Chat Mode Switching, Reasoning Effort Reset, and Quota Consumption in Codex Project Workflow",
-        "url": "https://github.com/openai/codex/issues/71553",
-        "createdAt": "2026-12-29T11:00:02Z",
-        "state": "open",
-        "comments": 0
-      },
-      {
-        "number": 71531,
-        "title": "[ChatGPT Plus] Instant unexpectedly transitions to Work with automatic higher intelligence disabled",
-        "url": "https://github.com/openai/codex/issues/71531",
-        "createdAt": "2026-12-29T08:14:25Z",
-        "state": "open",
-        "comments": 0
       }
     ],
-    "total": 37,
+    "total": 32,
     "incomplete": false
   }
 }
