@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T19:24:20Z",
+  "checkedAt": "2027-01-01T00:55:16Z",
   "policy": {
     "state": "review",
     "sources": [
@@ -21,8 +21,8 @@
         "missing": [],
         "mode": "check",
         "reason": "changed",
-        "fingerprint": "907f4f29ea91711d30ec91b05accfb703c228acda5779f2d3c05ae7401d7412f",
-        "changedAt": "2026-12-29T22:29:04Z"
+        "fingerprint": "ac2d3df28a7e11bfdddf4a1b9d0281a870d570626391c9259cd02a3b0ddd88b5",
+        "changedAt": "2027-01-01T00:55:16Z"
       },
       {
         "name": "Official release notes",
@@ -46,8 +46,8 @@
   },
   "community": {
     "state": "ok",
-    "since": "2026-12-24",
-    "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-24+%22shared+usage%22&type=issues",
+    "since": "2026-12-25",
+    "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-25+%22shared+usage%22&type=issues",
     "issues": [
       {
         "number": 71859,
@@ -114,7 +114,7 @@
         "comments": 1
       }
     ],
-    "total": 32,
+    "total": 29,
     "incomplete": false
   }
 }
