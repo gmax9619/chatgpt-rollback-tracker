@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T00:55:16Z",
+  "checkedAt": "2027-01-01T08:06:38Z",
   "policy": {
     "state": "review",
     "sources": [
@@ -49,6 +49,14 @@
     "since": "2026-12-25",
     "searchUrl": "https://github.com/search?q=repo%3Aopenai%2Fcodex+is%3Aissue+created%3A%3E%3D2026-12-25+%22shared+usage%22&type=issues",
     "issues": [
+      {
+        "number": 72003,
+        "title": "Repeated cybersecurity false positives during Unreal Engine 5.9 visual asset and UI development",
+        "url": "https://github.com/openai/codex/issues/72003",
+        "createdAt": "2027-01-01T02:09:45Z",
+        "state": "open",
+        "comments": 1
+      },
       {
         "number": 71859,
         "title": "Flexible Monthly Usage Limits and Credit Rollover for Plus and Pro Subscribers",
@@ -104,17 +112,9 @@
         "createdAt": "2026-12-30T02:52:57Z",
         "state": "open",
         "comments": 2
-      },
-      {
-        "number": 71627,
-        "title": "macOS ChatGPT app blocks existing Instant chats after hitting Codex/shared usage limit (only new Instant chats work)",
-        "url": "https://github.com/openai/codex/issues/71627",
-        "createdAt": "2026-12-29T19:50:26Z",
-        "state": "open",
-        "comments": 1
       }
     ],
-    "total": 29,
+    "total": 30,
     "incomplete": false
   }
 }
